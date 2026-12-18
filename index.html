@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Welcome to Carnatic music: a guide for new rasikas</title>
+<meta name="description" content="A first-time listener's guide to Carnatic music, today's concert pieces, and the art of improvisation.">
+<meta name="theme-color" content="#5C0820">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Arima:wght@400..700&family=Anek+Latin:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
+<style>
+/* A Margazhi morning: kumkum red and peacock green silk, zari gold, marigold, sandal paste, and a white kolam. */
+:root{
+  --kumkum:#7D0F2E; --kumkum-deep:#5C0820; --peacock:#005A5E; --zari:#F7B32B;
+  --sandal:#FBE8BC; --page:#FFF9EA; --ink:#2C1410; --soft:#6B4A3A; --line:#E8CB8C;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:400 1.125rem/1.6 "Anek Latin",system-ui,sans-serif}
+h1,h2,h3{line-height:1.1;margin:0;text-wrap:balance}
+h1{font:700 clamp(2.9rem,8vw,5.4rem)/1.02 Arima,serif;max-width:10ch}
+h2{font-size:clamp(1.9rem,5vw,2.9rem);font-weight:700;font-family:Arima,serif;color:var(--kumkum)}
+h3{font:700 1.4rem/1.2 Arima,serif}
+p{margin:.7rem 0 0;max-width:66ch}
+a{color:var(--peacock)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--zari);outline-offset:3px}
+.wrap{width:min(1040px,100% - 2.5rem);margin-inline:auto}
+
+header{position:relative;overflow:hidden;color:#fff;background:radial-gradient(ellipse at 78% 55%,#A31A41,var(--kumkum) 45%,var(--kumkum-deep))}
+.thoranam{height:84px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='84' viewBox='0 0 180 84'%3E%3Cg transform='translate(0 12) rotate(24)'%3E%3Cpath d='M0 0C13 14 11 38 0 54C-11 38 -13 14 0 0Z' fill='%232E7D3A'/%3E%3Cpath d='M0 4V46' stroke='%238FC06B' stroke-width='1.2'/%3E%3C/g%3E%3Cg transform='translate(0 12) rotate(-24)'%3E%3Cpath d='M0 0C13 14 11 38 0 54C-11 38 -13 14 0 0Z' fill='%232E7D3A'/%3E%3Cpath d='M0 4V46' stroke='%238FC06B' stroke-width='1.2'/%3E%3C/g%3E%3Cg transform='translate(0 12) rotate(0)'%3E%3Cpath d='M0 0C16 16 13 46 0 66C-13 46 -16 16 0 0Z' fill='%233C9447'/%3E%3Cpath d='M0 4V58' stroke='%238FC06B' stroke-width='1.2'/%3E%3C/g%3E%3Cg transform='translate(180 12) rotate(24)'%3E%3Cpath d='M0 0C13 14 11 38 0 54C-11 38 -13 14 0 0Z' fill='%232E7D3A'/%3E%3Cpath d='M0 4V46' stroke='%238FC06B' stroke-width='1.2'/%3E%3C/g%3E%3Cg transform='translate(180 12) rotate(-24)'%3E%3Cpath d='M0 0C13 14 11 38 0 54C-11 38 -13 14 0 0Z' fill='%232E7D3A'/%3E%3Cpath d='M0 4V46' stroke='%238FC06B' stroke-width='1.2'/%3E%3C/g%3E%3Cg transform='translate(180 12) rotate(0)'%3E%3Cpath d='M0 0C16 16 13 46 0 66C-13 46 -16 16 0 0Z' fill='%233C9447'/%3E%3Cpath d='M0 4V58' stroke='%238FC06B' stroke-width='1.2'/%3E%3C/g%3E%3Cpath d='M24.5 24.1Q26.4 27.5 23.0 29.2Q22.8 33.1 18.9 32.7Q16.7 35.9 13.6 33.5Q10.0 35.0 8.8 31.3Q5.0 30.6 5.9 26.8Q3.1 24.1 5.9 21.4Q5.0 17.6 8.8 16.9Q10.0 13.2 13.6 14.7Q16.7 12.3 18.9 15.5Q22.8 15.1 23.0 19.0Q26.4 20.7 24.5 24.1Z' fill='%23F28C00'/%3E%3Cpath d='M21.5 24.1Q22.6 26.9 19.9 28.3Q19.1 31.1 16.1 30.5Q13.6 32.1 11.8 29.7Q8.8 29.3 8.9 26.3Q6.9 24.1 8.9 21.9Q8.8 18.9 11.8 18.5Q13.6 16.1 16.1 17.7Q19.1 17.1 19.9 19.9Q22.6 21.3 21.5 24.1Z' fill='%23FFB21A'/%3E%3Ccircle cx='15.0' cy='24.1' r='2.9' fill='%23F28C00'/%3E%3Cpath d='M39.5 35.6Q41.4 39.0 38.0 40.7Q37.8 44.6 33.9 44.2Q31.7 47.4 28.6 45.0Q25.0 46.5 23.8 42.8Q20.0 42.1 20.9 38.3Q18.1 35.6 20.9 32.9Q20.0 29.1 23.8 28.4Q25.0 24.7 28.6 26.2Q31.7 23.8 33.9 27.0Q37.8 26.6 38.0 30.5Q41.4 32.2 39.5 35.6Z' fill='%23FFC928'/%3E%3Cpath d='M36.5 35.6Q37.6 38.4 34.9 39.8Q34.1 42.6 31.1 42.0Q28.6 43.6 26.8 41.2Q23.8 40.8 23.9 37.8Q21.9 35.6 23.9 33.4Q23.8 30.4 26.8 30.0Q28.6 27.6 31.1 29.2Q34.1 28.6 34.9 31.4Q37.6 32.8 36.5 35.6Z' fill='%23F7A400'/%3E%3Ccircle cx='30.0' cy='35.6' r='2.9' fill='%23FFC928'/%3E%3Cpath d='M54.5 44.5Q56.4 47.9 53.0 49.6Q52.8 53.5 48.9 53.1Q46.7 56.3 43.6 53.9Q40.0 55.4 38.8 51.7Q35.0 51.0 35.9 47.2Q33.1 44.5 35.9 41.8Q35.0 38.0 38.8 37.3Q40.0 33.6 43.6 35.1Q46.7 32.7 48.9 35.9Q52.8 35.5 53.0 39.4Q56.4 41.1 54.5 44.5Z' fill='%23F28C00'/%3E%3Cpath d='M51.5 44.5Q52.6 47.3 49.9 48.7Q49.1 51.5 46.1 50.9Q43.6 52.5 41.8 50.1Q38.8 49.7 38.9 46.7Q36.9 44.5 38.9 42.3Q38.8 39.3 41.8 38.9Q43.6 36.5 46.1 38.1Q49.1 37.5 49.9 40.3Q52.6 41.7 51.5 44.5Z' fill='%23FFB21A'/%3E%3Ccircle cx='45.0' cy='44.5' r='2.9' fill='%23F28C00'/%3E%3Cpath d='M69.5 50.9Q71.4 54.3 68.0 56.0Q67.8 59.9 63.9 59.5Q61.7 62.7 58.6 60.3Q55.0 61.8 53.8 58.1Q50.0 57.4 50.9 53.6Q48.1 50.9 50.9 48.2Q50.0 44.4 53.8 43.7Q55.0 40.0 58.6 41.5Q61.7 39.1 63.9 42.3Q67.8 41.9 68.0 45.8Q71.4 47.5 69.5 50.9Z' fill='%23FFC928'/%3E%3Cpath d='M66.5 50.9Q67.6 53.7 64.9 55.1Q64.1 57.9 61.1 57.3Q58.6 58.9 56.8 56.5Q53.8 56.1 53.9 53.1Q51.9 50.9 53.9 48.7Q53.8 45.7 56.8 45.3Q58.6 42.9 61.1 44.5Q64.1 43.9 64.9 46.7Q67.6 48.1 66.5 50.9Z' fill='%23F7A400'/%3E%3Ccircle cx='60.0' cy='50.9' r='2.9' fill='%23FFC928'/%3E%3Cpath d='M84.5 54.7Q86.4 58.1 83.0 59.8Q82.8 63.7 78.9 63.3Q76.7 66.5 73.6 64.1Q70.0 65.6 68.8 61.9Q65.0 61.2 65.9 57.4Q63.1 54.7 65.9 52.0Q65.0 48.2 68.8 47.5Q70.0 43.8 73.6 45.3Q76.7 42.9 78.9 46.1Q82.8 45.7 83.0 49.6Q86.4 51.3 84.5 54.7Z' fill='%23F28C00'/%3E%3Cpath d='M81.5 54.7Q82.6 57.5 79.9 58.9Q79.1 61.7 76.1 61.1Q73.6 62.7 71.8 60.3Q68.8 59.9 68.9 56.9Q66.9 54.7 68.9 52.5Q68.8 49.5 71.8 49.1Q73.6 46.7 76.1 48.3Q79.1 47.7 79.9 50.5Q82.6 51.9 81.5 54.7Z' fill='%23FFB21A'/%3E%3Ccircle cx='75.0' cy='54.7' r='2.9' fill='%23F28C00'/%3E%3Cpath d='M99.5 56.0Q101.4 59.4 98.0 61.1Q97.8 65.0 93.9 64.6Q91.7 67.8 88.6 65.4Q85.0 66.9 83.8 63.2Q80.0 62.5 80.9 58.7Q78.1 56.0 80.9 53.3Q80.0 49.5 83.8 48.8Q85.0 45.1 88.6 46.6Q91.7 44.2 93.9 47.4Q97.8 47.0 98.0 50.9Q101.4 52.6 99.5 56.0Z' fill='%23FFC928'/%3E%3Cpath d='M96.5 56.0Q97.6 58.8 94.9 60.2Q94.1 63.0 91.1 62.4Q88.6 64.0 86.8 61.6Q83.8 61.2 83.9 58.2Q81.9 56.0 83.9 53.8Q83.8 50.8 86.8 50.4Q88.6 48.0 91.1 49.6Q94.1 49.0 94.9 51.8Q97.6 53.2 96.5 56.0Z' fill='%23F7A400'/%3E%3Ccircle cx='90.0' cy='56.0' r='2.9' fill='%23FFC928'/%3E%3Cpath d='M114.5 54.7Q116.4 58.1 113.0 59.8Q112.8 63.7 108.9 63.3Q106.7 66.5 103.6 64.1Q100.0 65.6 98.8 61.9Q95.0 61.2 95.9 57.4Q93.1 54.7 95.9 52.0Q95.0 48.2 98.8 47.5Q100.0 43.8 103.6 45.3Q106.7 42.9 108.9 46.1Q112.8 45.7 113.0 49.6Q116.4 51.3 114.5 54.7Z' fill='%23F28C00'/%3E%3Cpath d='M111.5 54.7Q112.6 57.5 109.9 58.9Q109.1 61.7 106.1 61.1Q103.6 62.7 101.8 60.3Q98.8 59.9 98.9 56.9Q96.9 54.7 98.9 52.5Q98.8 49.5 101.8 49.1Q103.6 46.7 106.1 48.3Q109.1 47.7 109.9 50.5Q112.6 51.9 111.5 54.7Z' fill='%23FFB21A'/%3E%3Ccircle cx='105.0' cy='54.7' r='2.9' fill='%23F28C00'/%3E%3Cpath d='M129.5 50.9Q131.4 54.3 128.0 56.0Q127.8 59.9 123.9 59.5Q121.7 62.7 118.6 60.3Q115.0 61.8 113.8 58.1Q110.0 57.4 110.9 53.6Q108.1 50.9 110.9 48.2Q110.0 44.4 113.8 43.7Q115.0 40.0 118.6 41.5Q121.7 39.1 123.9 42.3Q127.8 41.9 128.0 45.8Q131.4 47.5 129.5 50.9Z' fill='%23FFC928'/%3E%3Cpath d='M126.5 50.9Q127.6 53.7 124.9 55.1Q124.1 57.9 121.1 57.3Q118.6 58.9 116.8 56.5Q113.8 56.1 113.9 53.1Q111.9 50.9 113.9 48.7Q113.8 45.7 116.8 45.3Q118.6 42.9 121.1 44.5Q124.1 43.9 124.9 46.7Q127.6 48.1 126.5 50.9Z' fill='%23F7A400'/%3E%3Ccircle cx='120.0' cy='50.9' r='2.9' fill='%23FFC928'/%3E%3Cpath d='M144.5 44.5Q146.4 47.9 143.0 49.6Q142.8 53.5 138.9 53.1Q136.7 56.3 133.6 53.9Q130.0 55.4 128.8 51.7Q125.0 51.0 125.9 47.2Q123.1 44.5 125.9 41.8Q125.0 38.0 128.8 37.3Q130.0 33.6 133.6 35.1Q136.7 32.7 138.9 35.9Q142.8 35.5 143.0 39.4Q146.4 41.1 144.5 44.5Z' fill='%23F28C00'/%3E%3Cpath d='M141.5 44.5Q142.6 47.3 139.9 48.7Q139.1 51.5 136.1 50.9Q133.6 52.5 131.8 50.1Q128.8 49.7 128.9 46.7Q126.9 44.5 128.9 42.3Q128.8 39.3 131.8 38.9Q133.6 36.5 136.1 38.1Q139.1 37.5 139.9 40.3Q142.6 41.7 141.5 44.5Z' fill='%23FFB21A'/%3E%3Ccircle cx='135.0' cy='44.5' r='2.9' fill='%23F28C00'/%3E%3Cpath d='M159.5 35.6Q161.4 39.0 158.0 40.7Q157.8 44.6 153.9 44.2Q151.7 47.4 148.6 45.0Q145.0 46.5 143.8 42.8Q140.0 42.1 140.9 38.3Q138.1 35.6 140.9 32.9Q140.0 29.1 143.8 28.4Q145.0 24.7 148.6 26.2Q151.7 23.8 153.9 27.0Q157.8 26.6 158.0 30.5Q161.4 32.2 159.5 35.6Z' fill='%23FFC928'/%3E%3Cpath d='M156.5 35.6Q157.6 38.4 154.9 39.8Q154.1 42.6 151.1 42.0Q148.6 43.6 146.8 41.2Q143.8 40.8 143.9 37.8Q141.9 35.6 143.9 33.4Q143.8 30.4 146.8 30.0Q148.6 27.6 151.1 29.2Q154.1 28.6 154.9 31.4Q157.6 32.8 156.5 35.6Z' fill='%23F7A400'/%3E%3Ccircle cx='150.0' cy='35.6' r='2.9' fill='%23FFC928'/%3E%3Cpath d='M174.5 24.1Q176.4 27.5 173.0 29.2Q172.8 33.1 168.9 32.7Q166.7 35.9 163.6 33.5Q160.0 35.0 158.8 31.3Q155.0 30.6 155.9 26.8Q153.1 24.1 155.9 21.4Q155.0 17.6 158.8 16.9Q160.0 13.2 163.6 14.7Q166.7 12.3 168.9 15.5Q172.8 15.1 173.0 19.0Q176.4 20.7 174.5 24.1Z' fill='%23F28C00'/%3E%3Cpath d='M171.5 24.1Q172.6 26.9 169.9 28.3Q169.1 31.1 166.1 30.5Q163.6 32.1 161.8 29.7Q158.8 29.3 158.9 26.3Q156.9 24.1 158.9 21.9Q158.8 18.9 161.8 18.5Q163.6 16.1 166.1 17.7Q169.1 17.1 169.9 19.9Q172.6 21.3 171.5 24.1Z' fill='%23FFB21A'/%3E%3Ccircle cx='165.0' cy='24.1' r='2.9' fill='%23F28C00'/%3E%3Cpath d='M14.0 11.0Q16.9 16.0 11.8 18.6Q11.5 24.3 5.8 23.7Q2.5 28.4 -2.0 24.9Q-7.3 27.0 -9.2 21.6Q-14.8 20.5 -13.4 14.9Q-17.6 11.0 -13.4 7.1Q-14.8 1.5 -9.2 0.4Q-7.3 -5.0 -2.0 -2.9Q2.5 -6.4 5.8 -1.7Q11.5 -2.3 11.8 3.4Q16.9 6.0 14.0 11.0Z' fill='%23F28C00'/%3E%3Cpath d='M9.5 11.0Q11.2 15.1 7.3 17.1Q6.0 21.4 1.7 20.4Q-2.1 22.8 -4.8 19.2Q-9.2 18.7 -8.9 14.3Q-12.0 11.0 -8.9 7.7Q-9.2 3.3 -4.8 2.8Q-2.1 -0.8 1.7 1.6Q6.0 0.6 7.3 4.9Q11.2 6.9 9.5 11.0Z' fill='%23FFC928'/%3E%3Ccircle cx='0' cy='11' r='4.2' fill='%23F28C00'/%3E%3Cpath d='M194.0 11.0Q196.9 16.0 191.8 18.6Q191.5 24.3 185.8 23.7Q182.5 28.4 178.0 24.9Q172.7 27.0 170.8 21.6Q165.2 20.5 166.6 14.9Q162.4 11.0 166.6 7.1Q165.2 1.5 170.8 0.4Q172.7 -5.0 178.0 -2.9Q182.5 -6.4 185.8 -1.7Q191.5 -2.3 191.8 3.4Q196.9 6.0 194.0 11.0Z' fill='%23F28C00'/%3E%3Cpath d='M189.5 11.0Q191.2 15.1 187.3 17.1Q186.0 21.4 181.7 20.4Q177.9 22.8 175.2 19.2Q170.8 18.7 171.1 14.3Q168.0 11.0 171.1 7.7Q170.8 3.3 175.2 2.8Q177.9 -0.8 181.7 1.6Q186.0 0.6 187.3 4.9Q191.2 6.9 189.5 11.0Z' fill='%23FFC928'/%3E%3Ccircle cx='180' cy='11' r='4.2' fill='%23F28C00'/%3E%3C/svg%3E") 50% 0 repeat-x}
+header .wrap{position:relative;display:grid;grid-template-columns:1fr minmax(0,430px);gap:2rem;align-items:center;padding:1rem 0 3rem}
+.nalvaravu{font:600 clamp(1.7rem,4vw,2.4rem)/1.3 Arima,serif;color:var(--zari);margin:0}
+header p{font-size:clamp(1.2rem,2.6vw,1.45rem);line-height:1.45;max-width:34ch;margin-top:1.2rem}
+header .by{font-size:1.15rem;font-weight:600;color:#FFE2A0;margin-top:1.1rem;max-width:60ch}
+.kolam{width:100%;display:block;overflow:visible}
+.kolam path,.mini path{fill:none;stroke:#fff;stroke-width:3.4;stroke-linejoin:round}
+.kolam circle{fill:var(--zari)}
+.kolam path{stroke-dasharray:1.02;animation:draw 5s ease-in-out both}
+@keyframes draw{from{stroke-dashoffset:1.02}to{stroke-dashoffset:0}}
+.mini{width:54px;height:54px;display:block;margin:0 0 .6rem -4px}
+.mini path{stroke:var(--kumkum);stroke-width:5} .mini circle{fill:var(--zari)}
+/* Temple border: the row of gopuram points woven where a silk sari's body meets its border */
+.temple{position:relative;height:30px;border-bottom:4px solid var(--zari);background:conic-gradient(from 155deg at 50% 0,var(--peacock) 50deg,transparent 0) 50% 0/26px 28px repeat-x}
+.temple.down{transform:scaleY(-1);background-color:transparent;margin-bottom:-1px}
+.arch{flex:none;display:inline-grid;place-items:end center;width:64px;height:80px;padding:0 6px 8px;background:var(--sandal);border:2px solid var(--zari);border-radius:32px 32px 4px 4px;box-shadow:inset 0 0 0 3px var(--page),inset 0 0 0 4px var(--zari)}
+.arch svg{width:46px;height:46px;display:block}
+nav{position:sticky;top:0;z-index:5;background:var(--peacock);border-bottom:5px solid var(--zari)}
+[role=tablist]{display:flex;gap:.25rem}
+[role=tab]{flex:0 1 auto;border:0;background:none;color:#fff;padding:.95rem 1.2rem .75rem;font-weight:600;line-height:1.15}
+[role=tab][aria-selected=true]{background:var(--zari);color:var(--ink)}
+[role=tab]:focus-visible{outline-color:#fff;outline-offset:-5px}
+
+section{padding:clamp(2.5rem,6vw,4rem) 0 0}
+main{padding-bottom:5rem}
+.intro{font-size:1.3rem;line-height:1.5;max-width:54ch}
+
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin-top:1.8rem}
+.three>div{border:2px solid var(--zari);border-radius:90px 90px 6px 6px;background:var(--sandal);box-shadow:inset 0 0 0 5px var(--page),inset 0 0 0 6px var(--zari);padding:2.6rem 1.7rem 1.8rem}
+.three h3{text-align:center;color:var(--kumkum)}
+.three p{font-size:1.06rem}
+
+dl.people{margin:1.6rem 0 0;display:grid;grid-template-columns:1fr 1fr;gap:0 3rem}
+dl.people div{position:relative;min-height:112px;padding-left:84px!important;border-top:1px solid var(--line);padding:1rem 0}
+dt{font-weight:700;font-size:1.2rem}
+dd{margin:.2rem 0 0}
+dl.people dt{font-family:Arima,serif;font-size:1.35rem}
+.people .arch{position:absolute;left:0;top:1rem}
+.people dd.pic{margin:0}
+
+.arc{list-style:none;margin:1.8rem 0 0;padding:0}
+.arc li{display:grid;grid-template-columns:13rem 1fr;gap:.3rem 2rem;padding:1.15rem 0;border-top:1px solid var(--line)}
+.arc .len{font-size:.98rem;color:var(--soft);margin:.25rem 0 0}
+.arc i{display:block;height:10px;border-radius:5px;background:radial-gradient(circle,#F28C00 0 4px,transparent 4.6px) 0 0/10px 10px round;min-width:10px;margin-top:.55rem}
+.arc p{margin-top:0}
+
+.tala{border:2px solid var(--zari);border-radius:6px;box-shadow:inset 0 0 0 4px var(--page),inset 0 0 0 5px var(--zari);background:var(--sandal);padding:clamp(1.3rem,4vw,2.2rem);margin-top:1.8rem}
+.row{display:flex;flex-wrap:wrap;gap:.6rem}
+.btn{border-radius:24px;border:2px solid var(--peacock);background:#fff;color:var(--peacock);padding:.6rem 1rem .48rem;font-weight:600;line-height:1.2;min-height:44px}
+.btn[aria-pressed=true],.btn.main{background:var(--peacock);color:#fff}
+.btn:hover{border-color:var(--kumkum)}
+.beats{display:grid;gap:5px;margin:1.3rem 0 1rem;padding:0;list-style:none}
+.beats li{background:#fff;border-top:6px solid var(--line);text-align:center;padding:.7rem .1rem .55rem;font-size:.95rem;line-height:1.2;min-width:0}
+.beats b{display:block;font-size:1.6rem;line-height:1.1}
+.beats li.start{border-top-color:var(--kumkum)}
+.beats li.on{background:var(--zari)}
+
+ul.plain{margin:1.2rem 0 0;padding-left:1.2rem;max-width:66ch}
+ul.plain li{margin:.55rem 0;padding-left:.25rem}
+
+.pieces{list-style:none;margin:1.8rem 0 0;padding:0;border-bottom:1px solid var(--line)}
+.pieces>li{border-top:1px solid var(--line)}
+summary{display:grid;grid-template-columns:46px 1fr auto;gap:.2rem 1rem;align-items:baseline;padding:1.15rem 0;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary .n{align-self:center;display:grid;place-items:center;width:46px;height:46px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M42.5 24.0Q46.4 30.0 40.0 33.2Q40.4 40.4 33.2 40.0Q30.0 46.4 24.0 42.5Q18.0 46.4 14.8 40.0Q7.6 40.4 8.0 33.2Q1.6 30.0 5.5 24.0Q1.6 18.0 8.0 14.8Q7.6 7.6 14.7 8.0Q18.0 1.6 24.0 5.5Q30.0 1.6 33.2 8.0Q40.4 7.6 40.0 14.7Q46.4 18.0 42.5 24.0Z' fill='%23F7A81B'/%3E%3Cpath d='M38.0 24.0Q41.0 28.6 36.1 31.0Q36.4 36.4 31.0 36.1Q28.6 41.0 24.0 38.0Q19.4 41.0 17.0 36.1Q11.6 36.4 11.9 31.0Q7.0 28.6 10.0 24.0Q7.0 19.4 11.9 17.0Q11.6 11.6 17.0 11.9Q19.4 7.0 24.0 10.0Q28.6 7.0 31.0 11.9Q36.4 11.6 36.1 17.0Q41.0 19.4 38.0 24.0Z' fill='%23FFC93C'/%3E%3C/svg%3E") center/contain no-repeat;font:700 1.15rem/1 "Anek Latin",sans-serif;color:var(--kumkum-deep)}
+summary .t{min-width:0;overflow-wrap:anywhere;font-size:clamp(1.35rem,3.6vw,1.8rem);font-weight:700;font-family:Arima,serif;line-height:1.15}
+summary .r{font-family:"Anek Latin",sans-serif;display:block;font-size:1.06rem;font-weight:400;font-stretch:100%;color:var(--soft);margin-top:.25rem;line-height:1.35}
+summary .k{white-space:nowrap;font-weight:600;color:var(--peacock)}
+summary .k::after{content:"+";display:inline-block;width:1.2rem;text-align:right;font-weight:700}
+details[open] summary .k::after{content:"\2212"}
+summary:hover .t{color:var(--peacock)}
+.body{padding:0 0 2rem 62px}
+#artists summary{grid-template-columns:64px 1fr auto;align-items:center}
+#artists .body{padding-left:80px}
+#artists .body p:first-child{margin-top:0}
+.facts{display:flex;flex-wrap:wrap;gap:.4rem 2.2rem;margin:0 0 .4rem}
+.facts div{display:flex;gap:.45rem}
+.facts dt{font-size:1rem;font-weight:400;color:var(--soft)}
+.facts dd{margin:0;font-size:1rem;font-weight:600}
+.west{border:2px solid var(--zari);border-radius:6px;box-shadow:inset 0 0 0 4px var(--page),inset 0 0 0 5px var(--zari);background:var(--sandal);padding:1.3rem clamp(1rem,3vw,1.6rem) 1.5rem;margin-top:1.4rem}
+.west h3{font-size:1.2rem}
+.scale{display:grid;grid-template-columns:5.2rem 1fr;gap:.35rem .6rem;margin:1rem 0 0;align-items:center}
+.scale>span{font-size:1rem;color:var(--soft)}
+.notes{display:flex;flex-wrap:wrap;gap:4px}
+.notes span{background:#fff;min-width:2.35rem;text-align:center;padding:.35rem .2rem .2rem;line-height:1.15;font-weight:700}
+.notes small{display:block;font-weight:400;font-size:.9rem;color:var(--soft)}
+.notes span.on{background:var(--zari)} .notes span.on small{color:var(--ink)}
+.keys{position:relative;height:120px;max-width:560px;margin:1.2rem 0 1.1rem;background:var(--ink);padding:2px}
+.keys .w,.keys .b{position:absolute;top:2px;display:flex;align-items:flex-end;justify-content:center;padding-bottom:.3rem;font-size:.9rem;font-weight:600}
+.keys .w{background:#fff;bottom:2px;color:var(--ink)}
+.keys .b{background:var(--ink);height:62%;z-index:1;color:#fff}
+.keys .w.in{background:#8CCBC3} .keys .b.in{background:#00898A}
+.keys .on,.keys .w.on{background:var(--zari)!important;color:var(--ink)}
+.hint{font-size:1rem;color:var(--soft)}
+
+.tech{display:grid;grid-template-columns:15rem 1fr;gap:1rem 2.5rem;padding:2rem 0;border-top:1px solid var(--line)}
+.tech h3{font-size:2rem;color:var(--kumkum)}
+.tech .say{font-size:1.1rem;color:var(--soft);margin-top:.4rem}
+.tech p:first-child{margin-top:0}
+.scroll{overflow-x:auto;margin-top:1.6rem}
+table{border-collapse:collapse;width:100%;min-width:560px;text-align:left}
+th,td{padding:.75rem 1rem .6rem 0;border-top:1px solid var(--line);vertical-align:top}
+thead th{border:0;color:var(--soft);font-weight:400}
+tbody th{font-weight:700}
+
+footer{background:var(--kumkum-deep);color:#fff}
+footer .wrap{padding:2.4rem 0 2.8rem}
+footer .nandri{font:600 1.9rem/1.3 Arima,serif;color:var(--zari)}
+footer p{margin:0}
+@media(max-width:760px){
+  header .wrap{display:block;padding:1.2rem 0 2.6rem}
+  header .kolam{position:absolute;right:-180px;top:-8px;width:290px;opacity:.75;z-index:0}
+  header .wrap>div{position:relative;z-index:1}
+  .three,dl.people,.arc li,.tech{grid-template-columns:1fr}
+  .tech{gap:.8rem}
+  [role=tablist]{width:100%}
+  nav .wrap{width:100%}
+  [role=tab]{flex:1;padding:.8rem .4rem .6rem;font-size:1rem}
+  .body,#artists .body{padding-left:0}
+  summary{grid-template-columns:42px 1fr auto;gap:.2rem .6rem}
+  summary .n{width:40px;height:40px}
+  summary .t{font-size:1.22rem}
+  .scale{grid-template-columns:1fr}
+  .beats li{font-size:.78rem}.beats b{font-size:1.3rem}
+  .keys .w,.keys .b{font-size:.75rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.kolam path{animation:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-Vocal" viewBox="0 0 64 64"><path d='M32 50C22 40 6 30 6 30C6 30 10 46 32 50Z' fill='#D9437A'/><path d='M32 50C54 40 58 30 58 30C58 30 42 46 32 50Z' fill='#D9437A'/><path d='M32 50C28 40 15 17 15 17C15 17 14 46 32 50Z' fill='#EE6C9A'/><path d='M32 50C50 40 49 17 49 17C49 17 36 46 32 50Z' fill='#EE6C9A'/><path d='M32 50C22 40 22 24 32 10C42 24 42 40 32 50Z' fill='#FFA9C4'/><path d='M14 52Q32 60 50 52' stroke='#2E7D3A' stroke-width='4' fill='none' stroke-linecap='round'/></symbol><symbol id="i-Violin" viewBox="0 0 64 64"><g transform='rotate(35 32 32)'><path d='M32 24C24 22 21 29 25 34C27 37 26 38 24 41C19 50 25 57 32 57C39 57 45 50 40 41C38 38 37 37 39 34C43 29 40 22 32 24Z' fill='#9A4A1E'/><path d='M30 4H34V44H30Z' fill='#4A1D12'/><circle cx='32' cy='5' r='3.4' fill='#4A1D12'/><path d='M27 47H37' stroke='#F5A81C' stroke-width='2'/><path d='M27 40V45M37 40V45' stroke='#4A1D12' stroke-width='1.4'/></g><path d='M12 54L56 24' stroke='#4A1D12' stroke-width='2.2' stroke-linecap='round'/></symbol><symbol id="i-Mridangam" viewBox="0 0 64 64"><path d='M8 22C20 10 44 10 56 24V42C44 54 20 54 8 42Z' fill='#9A4A1E'/><path d='M11 22L24 49L31 13L40 51L48 17L53 43' stroke='#F5A81C' stroke-width='1.7' fill='none'/><ellipse cx='9' cy='32' rx='4.5' ry='11' fill='#FFF3D6' stroke='#4A1D12' stroke-width='1.5'/><ellipse cx='55' cy='33' rx='4.5' ry='10' fill='#FFF3D6' stroke='#4A1D12' stroke-width='1.5'/><ellipse cx='55' cy='33' rx='2' ry='4.6' fill='#4A1D12'/></symbol><symbol id="i-Tabla" viewBox="0 0 64 64"><path d='M5 30C3 46 9 54 20 54C31 54 37 46 35 30Z' fill='#C9822B'/><ellipse cx='20' cy='29' rx='15.5' ry='6' fill='#FFF3D6' stroke='#4A1D12' stroke-width='1.6'/><ellipse cx='17' cy='29' rx='6' ry='2.4' fill='#4A1D12'/><path d='M40 25L37 54H61L58 25Z' fill='#9A4A1E'/><path d='M41 29L44 51L48 29L51 51L55 29L57 50' stroke='#F5A81C' stroke-width='1.5' fill='none'/><ellipse cx='49' cy='24' rx='10' ry='4.4' fill='#FFF3D6' stroke='#4A1D12' stroke-width='1.6'/><ellipse cx='49' cy='24' rx='4.4' ry='1.9' fill='#4A1D12'/></symbol><symbol id="i-Ghatam" viewBox="0 0 64 64"><path d='M24 14H40L38 21C52 25 57 34 55 43C53 53 43 57 32 57C21 57 11 53 9 43C7 34 12 25 26 21Z' fill='#B5532A'/><ellipse cx='32' cy='14' rx='9' ry='3' fill='#4A1D12'/><path d='M15 35Q32 43 49 35' stroke='#F5A81C' stroke-width='2' fill='none'/></symbol><symbol id="i-Tambura" viewBox="0 0 64 64"><path d='M29 5H35L36 40H28Z' fill='#4A1D12'/><circle cx='32' cy='47' r='13' fill='#9A4A1E'/><path d='M25 47H39' stroke='#FFF3D6' stroke-width='2.4'/><path d='M30.5 8V47M33.5 8V47' stroke='#F5A81C' stroke-width='1'/><path d='M25 10H29M35 10H39M25 16H29M35 16H39' stroke='#F5A81C' stroke-width='2.6' stroke-linecap='round'/></symbol></svg>
+
+<header>
+  <div class="thoranam" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+    <p class="nalvaravu" lang="ta">நல்வரவு</p>
+    <h1>Welcome to Carnatic music</h1>
+    <p>A guide for new rasikas, the listeners whose attention completes a concert.</p>
+    <p class="by" id="byline">Geeta's Fremont Margazhi, December 18, 2026</p>
+    </div>
+    <svg class="kolam" viewBox="-182 -182 364 364" aria-hidden="true"><g class="dots"><circle cx="-160" cy="0" r="3.2"/><circle cx="-120" cy="-40" r="3.2"/><circle cx="-120" cy="0" r="3.2"/><circle cx="-120" cy="40" r="3.2"/><circle cx="-80" cy="-80" r="3.2"/><circle cx="-80" cy="-40" r="3.2"/><circle cx="-80" cy="0" r="3.2"/><circle cx="-80" cy="40" r="3.2"/><circle cx="-80" cy="80" r="3.2"/><circle cx="-40" cy="-120" r="3.2"/><circle cx="-40" cy="-80" r="3.2"/><circle cx="-40" cy="-40" r="3.2"/><circle cx="-40" cy="0" r="3.2"/><circle cx="-40" cy="40" r="3.2"/><circle cx="-40" cy="80" r="3.2"/><circle cx="-40" cy="120" r="3.2"/><circle cx="0" cy="-160" r="3.2"/><circle cx="0" cy="-120" r="3.2"/><circle cx="0" cy="-80" r="3.2"/><circle cx="0" cy="-40" r="3.2"/><circle cx="0" cy="0" r="3.2"/><circle cx="0" cy="40" r="3.2"/><circle cx="0" cy="80" r="3.2"/><circle cx="0" cy="120" r="3.2"/><circle cx="0" cy="160" r="3.2"/><circle cx="40" cy="-120" r="3.2"/><circle cx="40" cy="-80" r="3.2"/><circle cx="40" cy="-40" r="3.2"/><circle cx="40" cy="0" r="3.2"/><circle cx="40" cy="40" r="3.2"/><circle cx="40" cy="80" r="3.2"/><circle cx="40" cy="120" r="3.2"/><circle cx="80" cy="-80" r="3.2"/><circle cx="80" cy="-40" r="3.2"/><circle cx="80" cy="0" r="3.2"/><circle cx="80" cy="40" r="3.2"/><circle cx="80" cy="80" r="3.2"/><circle cx="120" cy="-40" r="3.2"/><circle cx="120" cy="0" r="3.2"/><circle cx="120" cy="40" r="3.2"/><circle cx="160" cy="0" r="3.2"/></g><path pathLength="1" d="M174.4 0.0C174.4 8.8 168.8 14.4 160.0 14.4C151.2 14.4 145.7 5.7 140.0 0.0C134.3 -5.7 125.7 -14.3 120.0 -20.0C114.3 -25.7 105.6 -31.2 105.6 -40.0C105.6 -48.8 111.2 -54.4 120.0 -54.4C128.8 -54.4 134.4 -48.8 134.4 -40.0C134.4 -31.2 125.7 -25.7 120.0 -20.0C114.3 -14.3 105.7 -5.7 100.0 0.0C94.3 5.7 88.8 14.4 80.0 14.4C71.2 14.4 65.7 5.7 60.0 0.0C54.3 -5.7 48.8 -14.4 40.0 -14.4C31.2 -14.4 25.7 -5.7 20.0 0.0C14.3 5.7 5.7 14.3 0.0 20.0C-5.7 25.7 -14.4 31.2 -14.4 40.0C-14.4 48.8 -5.7 54.3 0.0 60.0C5.7 65.7 14.4 71.2 14.4 80.0C14.4 88.8 5.7 94.3 0.0 100.0C-5.7 105.7 -14.3 114.3 -20.0 120.0C-25.7 125.7 -31.2 134.4 -40.0 134.4C-48.8 134.4 -54.4 128.8 -54.4 120.0C-54.4 111.2 -48.8 105.6 -40.0 105.6C-31.2 105.6 -25.7 114.3 -20.0 120.0C-14.3 125.7 -5.7 134.3 0.0 140.0C5.7 145.7 14.4 151.2 14.4 160.0C14.4 168.8 8.8 174.4 0.0 174.4C-8.8 174.4 -14.4 168.8 -14.4 160.0C-14.4 151.2 -5.7 145.7 0.0 140.0C5.7 134.3 14.3 125.7 20.0 120.0C25.7 114.3 31.2 105.6 40.0 105.6C48.8 105.6 54.4 111.2 54.4 120.0C54.4 128.8 48.8 134.4 40.0 134.4C31.2 134.4 25.7 125.7 20.0 120.0C14.3 114.3 5.7 105.7 0.0 100.0C-5.7 94.3 -14.4 88.8 -14.4 80.0C-14.4 71.2 -5.7 65.7 0.0 60.0C5.7 54.3 14.4 48.8 14.4 40.0C14.4 31.2 5.7 25.7 0.0 20.0C-5.7 14.3 -14.3 5.7 -20.0 0.0C-25.7 -5.7 -31.2 -14.4 -40.0 -14.4C-48.8 -14.4 -54.3 -5.7 -60.0 0.0C-65.7 5.7 -71.2 14.4 -80.0 14.4C-88.8 14.4 -94.3 5.7 -100.0 0.0C-105.7 -5.7 -114.3 -14.3 -120.0 -20.0C-125.7 -25.7 -134.4 -31.2 -134.4 -40.0C-134.4 -48.8 -128.8 -54.4 -120.0 -54.4C-111.2 -54.4 -105.6 -48.8 -105.6 -40.0C-105.6 -31.2 -114.3 -25.7 -120.0 -20.0C-125.7 -14.3 -134.3 -5.7 -140.0 0.0C-145.7 5.7 -151.2 14.4 -160.0 14.4C-168.8 14.4 -174.4 8.8 -174.4 0.0C-174.4 -8.8 -168.8 -14.4 -160.0 -14.4C-151.2 -14.4 -145.7 -5.7 -140.0 0.0C-134.3 5.7 -125.7 14.3 -120.0 20.0C-114.3 25.7 -105.6 31.2 -105.6 40.0C-105.6 48.8 -111.2 54.4 -120.0 54.4C-128.8 54.4 -134.4 48.8 -134.4 40.0C-134.4 31.2 -125.7 25.7 -120.0 20.0C-114.3 14.3 -105.7 5.7 -100.0 0.0C-94.3 -5.7 -88.8 -14.4 -80.0 -14.4C-71.2 -14.4 -65.7 -5.7 -60.0 0.0C-54.3 5.7 -48.8 14.4 -40.0 14.4C-31.2 14.4 -25.7 5.7 -20.0 0.0C-14.3 -5.7 -5.7 -14.3 0.0 -20.0C5.7 -25.7 14.4 -31.2 14.4 -40.0C14.4 -48.8 5.7 -54.3 0.0 -60.0C-5.7 -65.7 -14.4 -71.2 -14.4 -80.0C-14.4 -88.8 -5.7 -94.3 0.0 -100.0C5.7 -105.7 14.3 -114.3 20.0 -120.0C25.7 -125.7 31.2 -134.4 40.0 -134.4C48.8 -134.4 54.4 -128.8 54.4 -120.0C54.4 -111.2 48.8 -105.6 40.0 -105.6C31.2 -105.6 25.7 -114.3 20.0 -120.0C14.3 -125.7 5.7 -134.3 0.0 -140.0C-5.7 -145.7 -14.4 -151.2 -14.4 -160.0C-14.4 -168.8 -8.8 -174.4 0.0 -174.4C8.8 -174.4 14.4 -168.8 14.4 -160.0C14.4 -151.2 5.7 -145.7 0.0 -140.0C-5.7 -134.3 -14.3 -125.7 -20.0 -120.0C-25.7 -114.3 -31.2 -105.6 -40.0 -105.6C-48.8 -105.6 -54.4 -111.2 -54.4 -120.0C-54.4 -128.8 -48.8 -134.4 -40.0 -134.4C-31.2 -134.4 -25.7 -125.7 -20.0 -120.0C-14.3 -114.3 -5.7 -105.7 0.0 -100.0C5.7 -94.3 14.4 -88.8 14.4 -80.0C14.4 -71.2 5.7 -65.7 0.0 -60.0C-5.7 -54.3 -14.4 -48.8 -14.4 -40.0C-14.4 -31.2 -5.7 -25.7 0.0 -20.0C5.7 -14.3 14.3 -5.7 20.0 0.0C25.7 5.7 31.2 14.4 40.0 14.4C48.8 14.4 54.3 5.7 60.0 0.0C65.7 -5.7 71.2 -14.4 80.0 -14.4C88.8 -14.4 94.3 -5.7 100.0 0.0C105.7 5.7 114.3 14.3 120.0 20.0C125.7 25.7 134.4 31.2 134.4 40.0C134.4 48.8 128.8 54.4 120.0 54.4C111.2 54.4 105.6 48.8 105.6 40.0C105.6 31.2 114.3 25.7 120.0 20.0C125.7 14.3 134.3 5.7 140.0 0.0C145.7 -5.7 151.2 -14.4 160.0 -14.4C168.8 -14.4 174.4 -8.8 174.4 0.0Z"/><path pathLength="1" d="M94.4 80.0C94.4 88.8 88.8 94.4 80.0 94.4C71.2 94.4 65.7 85.7 60.0 80.0C54.3 74.3 45.7 65.7 40.0 60.0C34.3 54.3 25.6 48.8 25.6 40.0C25.6 31.2 31.2 25.6 40.0 25.6C48.8 25.6 54.3 34.3 60.0 40.0C65.7 45.7 74.3 54.3 80.0 60.0C85.7 65.7 94.4 71.2 94.4 80.0Z"/><path pathLength="1" d="M60.0 80.0C65.7 74.3 74.3 65.7 80.0 60.0C85.7 54.3 94.4 48.8 94.4 40.0C94.4 31.2 88.8 25.6 80.0 25.6C71.2 25.6 65.7 34.3 60.0 40.0C54.3 45.7 45.7 54.3 40.0 60.0C34.3 65.7 25.6 71.2 25.6 80.0C25.6 88.8 31.2 94.4 40.0 94.4C48.8 94.4 54.3 85.7 60.0 80.0Z"/><path pathLength="1" d="M-60.0 -80.0C-65.7 -74.3 -74.3 -65.7 -80.0 -60.0C-85.7 -54.3 -94.4 -48.8 -94.4 -40.0C-94.4 -31.2 -88.8 -25.6 -80.0 -25.6C-71.2 -25.6 -65.7 -34.3 -60.0 -40.0C-54.3 -45.7 -45.7 -54.3 -40.0 -60.0C-34.3 -65.7 -25.6 -71.2 -25.6 -80.0C-25.6 -88.8 -31.2 -94.4 -40.0 -94.4C-48.8 -94.4 -54.3 -85.7 -60.0 -80.0Z"/><path pathLength="1" d="M-80.0 -60.0C-85.7 -65.7 -94.4 -71.2 -94.4 -80.0C-94.4 -88.8 -88.8 -94.4 -80.0 -94.4C-71.2 -94.4 -65.7 -85.7 -60.0 -80.0C-54.3 -74.3 -45.7 -65.7 -40.0 -60.0C-34.3 -54.3 -25.6 -48.8 -25.6 -40.0C-25.6 -31.2 -31.2 -25.6 -40.0 -25.6C-48.8 -25.6 -54.3 -34.3 -60.0 -40.0C-65.7 -45.7 -74.3 -54.3 -80.0 -60.0Z"/><path pathLength="1" d="M-60.0 40.0C-65.7 45.7 -74.3 54.3 -80.0 60.0C-85.7 65.7 -94.4 71.2 -94.4 80.0C-94.4 88.8 -88.8 94.4 -80.0 94.4C-71.2 94.4 -65.7 85.7 -60.0 80.0C-54.3 74.3 -45.7 65.7 -40.0 60.0C-34.3 54.3 -25.6 48.8 -25.6 40.0C-25.6 31.2 -31.2 25.6 -40.0 25.6C-48.8 25.6 -54.3 34.3 -60.0 40.0Z"/><path pathLength="1" d="M-80.0 60.0C-85.7 54.3 -94.4 48.8 -94.4 40.0C-94.4 31.2 -88.8 25.6 -80.0 25.6C-71.2 25.6 -65.7 34.3 -60.0 40.0C-54.3 45.7 -45.7 54.3 -40.0 60.0C-34.3 65.7 -25.6 71.2 -25.6 80.0C-25.6 88.8 -31.2 94.4 -40.0 94.4C-48.8 94.4 -54.3 85.7 -60.0 80.0C-65.7 74.3 -74.3 65.7 -80.0 60.0Z"/><path pathLength="1" d="M94.4 -80.0C94.4 -71.2 85.7 -65.7 80.0 -60.0C74.3 -54.3 65.7 -45.7 60.0 -40.0C54.3 -34.3 48.8 -25.6 40.0 -25.6C31.2 -25.6 25.6 -31.2 25.6 -40.0C25.6 -48.8 34.3 -54.3 40.0 -60.0C45.7 -65.7 54.3 -74.3 60.0 -80.0C65.7 -85.7 71.2 -94.4 80.0 -94.4C88.8 -94.4 94.4 -88.8 94.4 -80.0Z"/><path pathLength="1" d="M80.0 -60.0C74.3 -65.7 65.7 -74.3 60.0 -80.0C54.3 -85.7 48.8 -94.4 40.0 -94.4C31.2 -94.4 25.6 -88.8 25.6 -80.0C25.6 -71.2 34.3 -65.7 40.0 -60.0C45.7 -54.3 54.3 -45.7 60.0 -40.0C65.7 -34.3 71.2 -25.6 80.0 -25.6C88.8 -25.6 94.4 -31.2 94.4 -40.0C94.4 -48.8 85.7 -54.3 80.0 -60.0Z"/></svg>
+  </div>
+  <div class="temple" aria-hidden="true"></div>
+</header>
+
+<nav aria-label="Guide sections">
+  <div class="wrap" role="tablist">
+    <button role="tab" id="tab-music" aria-controls="music" aria-selected="true">Carnatic music</button>
+    <button role="tab" id="tab-today" aria-controls="today" aria-selected="false" tabindex="-1">Today's concert</button>
+    <button role="tab" id="tab-improv" aria-controls="improv" aria-selected="false" tabindex="-1">Improvisation</button>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<!-- ============ TAB 1 ============ -->
+<div role="tabpanel" id="music" aria-labelledby="tab-music">
+  <section>
+    <svg class="mini" viewBox="-62 -62 124 124" aria-hidden="true"><circle cx="-40" cy="0" r="4"/><circle cx="0" cy="-40" r="4"/><circle cx="0" cy="0" r="4"/><circle cx="0" cy="40" r="4"/><circle cx="40" cy="0" r="4"/><path d="M14.4 40.0C14.4 48.8 8.8 54.4 0.0 54.4C-8.8 54.4 -14.4 48.8 -14.4 40.0C-14.4 31.2 -5.7 25.7 0.0 20.0C5.7 14.3 14.3 5.7 20.0 0.0C25.7 -5.7 31.2 -14.4 40.0 -14.4C48.8 -14.4 54.4 -8.8 54.4 0.0C54.4 8.8 48.8 14.4 40.0 14.4C31.2 14.4 25.7 5.7 20.0 0.0C14.3 -5.7 5.7 -14.3 0.0 -20.0C-5.7 -25.7 -14.4 -31.2 -14.4 -40.0C-14.4 -48.8 -8.8 -54.4 0.0 -54.4C8.8 -54.4 14.4 -48.8 14.4 -40.0C14.4 -31.2 5.7 -25.7 0.0 -20.0C-5.7 -14.3 -14.3 -5.7 -20.0 0.0C-25.7 5.7 -31.2 14.4 -40.0 14.4C-48.8 14.4 -54.4 8.8 -54.4 0.0C-54.4 -8.8 -48.8 -14.4 -40.0 -14.4C-31.2 -14.4 -25.7 -5.7 -20.0 0.0C-14.3 5.7 -5.7 14.3 0.0 20.0C5.7 25.7 14.4 31.2 14.4 40.0Z"/></svg><h2>What you are about to hear</h2>
+    <p class="intro">Carnatic music is the classical music of South India. It is built on melody and rhythm instead of chords, and much of what happens on stage is made up in the moment.</p>
+    <p>Most of the songs are devotional poems in Telugu, Sanskrit, Tamil, Kannada or Marathi. You don't need to know the language, or share the faith, to be moved by them. Three ideas will carry you through the whole concert.</p>
+    <div class="three">
+      <div><h3>Raga, the melody</h3><p>A raga starts with a set of notes, as a scale does. It also has its own phrases, slides and oscillations, called gamakas, and its own mood. Two ragas can share the same notes and still sound like different people.</p></div>
+      <div><h3>Tala, the rhythm</h3><p>A tala is a repeating cycle of beats. Musicians and listeners keep it by hand with claps, finger counts and waves. You will see people in the audience doing it, and you can join in.</p></div>
+      <div><h3>Sruti, the home note</h3><p>The steady hum behind everything is the tambura. It holds the home note, called Sa. Every other note is heard in relation to it, like the "do" in do re mi.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <svg class="mini" viewBox="-62 -62 124 124" aria-hidden="true"><circle cx="-40" cy="0" r="4"/><circle cx="0" cy="-40" r="4"/><circle cx="0" cy="0" r="4"/><circle cx="0" cy="40" r="4"/><circle cx="40" cy="0" r="4"/><path d="M14.4 40.0C14.4 48.8 8.8 54.4 0.0 54.4C-8.8 54.4 -14.4 48.8 -14.4 40.0C-14.4 31.2 -5.7 25.7 0.0 20.0C5.7 14.3 14.3 5.7 20.0 0.0C25.7 -5.7 31.2 -14.4 40.0 -14.4C48.8 -14.4 54.4 -8.8 54.4 0.0C54.4 8.8 48.8 14.4 40.0 14.4C31.2 14.4 25.7 5.7 20.0 0.0C14.3 -5.7 5.7 -14.3 0.0 -20.0C-5.7 -25.7 -14.4 -31.2 -14.4 -40.0C-14.4 -48.8 -8.8 -54.4 0.0 -54.4C8.8 -54.4 14.4 -48.8 14.4 -40.0C14.4 -31.2 5.7 -25.7 0.0 -20.0C-5.7 -14.3 -14.3 -5.7 -20.0 0.0C-25.7 5.7 -31.2 14.4 -40.0 14.4C-48.8 14.4 -54.4 8.8 -54.4 0.0C-54.4 -8.8 -48.8 -14.4 -40.0 -14.4C-31.2 -14.4 -25.7 -5.7 -20.0 0.0C-14.3 5.7 -5.7 14.3 0.0 20.0C5.7 25.7 14.4 31.2 14.4 40.0Z"/></svg><h2>Who is on stage</h2>
+    <p>A Carnatic concert, or kutcheri, is chamber music. There is no conductor and usually no written score. The musicians listen, answer and surprise each other.</p>
+    <dl class="people">
+      <div><dt><span class="arch" aria-hidden="true"><svg><use href="#i-Vocal"/></svg></span>Main artist</dt><dd>Chooses the pieces, leads the melody and decides when to improvise. It may be a singer or an instrumentalist. Today it is a vocalist.</dd></div>
+      <div><dt><span class="arch" aria-hidden="true"><svg><use href="#i-Violin"/></svg></span>Violin</dt><dd>Held between the shoulder and the foot while seated on the floor. It shadows the main artist a heartbeat behind, then takes solo turns in reply.</dd></div>
+      <div><dt><span class="arch" aria-hidden="true"><svg><use href="#i-Mridangam"/></svg></span>Mridangam</dt><dd>The two-headed drum at the rhythmic centre. The right side rings with pitch, the left side gives the bass. It plays the shape of each song, not just the beat.</dd></div>
+      <div><dt><span class="arch" aria-hidden="true"><svg><use href="#i-Tabla"/></svg></span>Tabla</dt><dd>A pair of drums from the Hindustani music of North India, one for each hand. The small wooden drum sings a clear pitch and the larger one swoops and bends in the bass. It is a special addition to a Carnatic stage, and you can hear it today.</dd></div>
+      <div><dt><span class="arch" aria-hidden="true"><svg><use href="#i-Ghatam"/></svg></span>Ghatam, kanjira and morsing</dt><dd>A clay pot, a small frame drum with a jingle, and a jaw harp. You will often meet one of these in the second percussion seat at other concerts.</dd></div>
+      <div><dt><span class="arch" aria-hidden="true"><svg><use href="#i-Tambura"/></svg></span>Tambura</dt><dd>The long-necked lute, or its electronic version, that sounds the drone from the first moment to the last.</dd></div>
+    </dl>
+  </section>
+
+  <section>
+    <svg class="mini" viewBox="-62 -62 124 124" aria-hidden="true"><circle cx="-40" cy="0" r="4"/><circle cx="0" cy="-40" r="4"/><circle cx="0" cy="0" r="4"/><circle cx="0" cy="40" r="4"/><circle cx="40" cy="0" r="4"/><path d="M14.4 40.0C14.4 48.8 8.8 54.4 0.0 54.4C-8.8 54.4 -14.4 48.8 -14.4 40.0C-14.4 31.2 -5.7 25.7 0.0 20.0C5.7 14.3 14.3 5.7 20.0 0.0C25.7 -5.7 31.2 -14.4 40.0 -14.4C48.8 -14.4 54.4 -8.8 54.4 0.0C54.4 8.8 48.8 14.4 40.0 14.4C31.2 14.4 25.7 5.7 20.0 0.0C14.3 -5.7 5.7 -14.3 0.0 -20.0C-5.7 -25.7 -14.4 -31.2 -14.4 -40.0C-14.4 -48.8 -8.8 -54.4 0.0 -54.4C8.8 -54.4 14.4 -48.8 14.4 -40.0C14.4 -31.2 5.7 -25.7 0.0 -20.0C-5.7 -14.3 -14.3 -5.7 -20.0 0.0C-25.7 5.7 -31.2 14.4 -40.0 14.4C-48.8 14.4 -54.4 8.8 -54.4 0.0C-54.4 -8.8 -48.8 -14.4 -40.0 -14.4C-31.2 -14.4 -25.7 -5.7 -20.0 0.0C-14.3 5.7 -5.7 14.3 0.0 20.0C5.7 25.7 14.4 31.2 14.4 40.0Z"/></svg><h2>How a concert unfolds</h2>
+    <p>A concert warms up, deepens, then lets go. The bars compare roughly how long each part can last. Every artist shapes this differently.</p>
+    <ol class="arc">
+      <li><div><h3>Varnam</h3><p class="len">5 to 10 minutes</p><i style="width:16%"></i></div><p>The opener. It is a tightly composed piece, often sung at two speeds, that packs in a raga's key phrases. It warms up the performers and tunes your ear.</p></li>
+      <li><div><h3>Kriti</h3><p class="len">5 to 15 minutes each</p><i style="width:25%"></i></div><p>The heart of the repertoire. A kriti usually has three parts: the pallavi (refrain), the anupallavi (second theme, often climbing higher) and the charanam (verse). Lines return with richer variations called sangatis. Many concerts place a song to Ganesha early, to clear the way.</p></li>
+      <li><div><h3>Submain</h3><p class="len">15 to 25 minutes</p><i style="width:42%"></i></div><p>The second most detailed piece. Expect some improvisation around the song, perhaps an opening alapanai or a round of swarams.</p></li>
+      <li><div><h3>Main</h3><p class="len">30 to 60 minutes</p><i style="width:100%"></i></div><p>The centrepiece. It can include a long alapanai, the kriti, neraval and swarams. It commonly leads to the thani avartanam, when the percussionists take the stage alone.</p></li>
+      <li><div><h3>Ragam Tanam Pallavi (RTP)</h3><p class="len">20 to 60 minutes</p><i style="width:92%"></i></div><p>The most improvised item. A free exploration of the raga (ragam) becomes pulsing and rhythmic (tanam), then arrives at a single line of text (pallavi) that is turned inside out through melody and mathematics.</p></li>
+      <li><div><h3>Thukkadas</h3><p class="len">3 to 8 minutes each</p><i style="width:13%"></i></div><p>Shorter, lighter pieces after the heavy lifting. Abhangs, bhajans, padams, javalis and thillanas all belong here. Sit back, or clap along if invited.</p></li>
+      <li><div><h3>Mangalam</h3><p class="len">1 to 3 minutes</p><i style="width:5%"></i></div><p>The closing blessing, wishing well to all. When you hear it, the concert is complete.</p></li>
+    </ol>
+  </section>
+
+  <section>
+    <svg class="mini" viewBox="-62 -62 124 124" aria-hidden="true"><circle cx="-40" cy="0" r="4"/><circle cx="0" cy="-40" r="4"/><circle cx="0" cy="0" r="4"/><circle cx="0" cy="40" r="4"/><circle cx="40" cy="0" r="4"/><path d="M14.4 40.0C14.4 48.8 8.8 54.4 0.0 54.4C-8.8 54.4 -14.4 48.8 -14.4 40.0C-14.4 31.2 -5.7 25.7 0.0 20.0C5.7 14.3 14.3 5.7 20.0 0.0C25.7 -5.7 31.2 -14.4 40.0 -14.4C48.8 -14.4 54.4 -8.8 54.4 0.0C54.4 8.8 48.8 14.4 40.0 14.4C31.2 14.4 25.7 5.7 20.0 0.0C14.3 -5.7 5.7 -14.3 0.0 -20.0C-5.7 -25.7 -14.4 -31.2 -14.4 -40.0C-14.4 -48.8 -8.8 -54.4 0.0 -54.4C8.8 -54.4 14.4 -48.8 14.4 -40.0C14.4 -31.2 5.7 -25.7 0.0 -20.0C-5.7 -14.3 -14.3 -5.7 -20.0 0.0C-25.7 5.7 -31.2 14.4 -40.0 14.4C-48.8 14.4 -54.4 8.8 -54.4 0.0C-54.4 -8.8 -48.8 -14.4 -40.0 -14.4C-31.2 -14.4 -25.7 -5.7 -20.0 0.0C-14.3 5.7 -5.7 14.3 0.0 20.0C5.7 25.7 14.4 31.2 14.4 40.0Z"/></svg><h2>Keep the beat</h2>
+    <p>Choose a tala, press start and follow with your hand on your thigh. For finger counts, tap your little finger first and work inward.</p>
+    <div class="tala">
+      <div class="row" id="talaPick"></div>
+      <p id="talaText"></p>
+      <ol class="beats" id="beats"></ol>
+      <button class="btn main" id="talaGo">Start the count</button>
+    </div>
+  </section>
+
+  <section>
+    <svg class="mini" viewBox="-62 -62 124 124" aria-hidden="true"><circle cx="-40" cy="0" r="4"/><circle cx="0" cy="-40" r="4"/><circle cx="0" cy="0" r="4"/><circle cx="0" cy="40" r="4"/><circle cx="40" cy="0" r="4"/><path d="M14.4 40.0C14.4 48.8 8.8 54.4 0.0 54.4C-8.8 54.4 -14.4 48.8 -14.4 40.0C-14.4 31.2 -5.7 25.7 0.0 20.0C5.7 14.3 14.3 5.7 20.0 0.0C25.7 -5.7 31.2 -14.4 40.0 -14.4C48.8 -14.4 54.4 -8.8 54.4 0.0C54.4 8.8 48.8 14.4 40.0 14.4C31.2 14.4 25.7 5.7 20.0 0.0C14.3 -5.7 5.7 -14.3 0.0 -20.0C-5.7 -25.7 -14.4 -31.2 -14.4 -40.0C-14.4 -48.8 -8.8 -54.4 0.0 -54.4C8.8 -54.4 14.4 -48.8 14.4 -40.0C14.4 -31.2 5.7 -25.7 0.0 -20.0C-5.7 -14.3 -14.3 -5.7 -20.0 0.0C-25.7 5.7 -31.2 14.4 -40.0 14.4C-48.8 14.4 -54.4 8.8 -54.4 0.0C-54.4 -8.8 -48.8 -14.4 -40.0 -14.4C-31.2 -14.4 -25.7 -5.7 -20.0 0.0C-14.3 5.7 -5.7 14.3 0.0 20.0C5.7 25.7 14.4 31.2 14.4 40.0Z"/></svg><h2>Good to know as a rasika</h2>
+    <ul class="plain">
+      <li>Clap after a piece ends. It is also welcome after an alapanai, a violin reply, a round of swarams or the percussion solo.</li>
+      <li>You may hear "sabash", "bhale" or "aha" from the audience. That is appreciation in real time, and musicians love it.</li>
+      <li>You don't have to follow everything. Pick one thing per piece: the drone, the hand count, or the violin's answers.</li>
+      <li>If a raga reminds you of another song, you are doing it right. That is how rasikas learn to recognise them.</li>
+    </ul>
+  </section>
+</div>
+
+<!-- ============ TAB 2 ============ -->
+<div role="tabpanel" id="today" aria-labelledby="tab-today" hidden>
+  <section>
+    <svg class="mini" viewBox="-62 -62 124 124" aria-hidden="true"><circle cx="-40" cy="0" r="4"/><circle cx="0" cy="-40" r="4"/><circle cx="0" cy="0" r="4"/><circle cx="0" cy="40" r="4"/><circle cx="40" cy="0" r="4"/><path d="M14.4 40.0C14.4 48.8 8.8 54.4 0.0 54.4C-8.8 54.4 -14.4 48.8 -14.4 40.0C-14.4 31.2 -5.7 25.7 0.0 20.0C5.7 14.3 14.3 5.7 20.0 0.0C25.7 -5.7 31.2 -14.4 40.0 -14.4C48.8 -14.4 54.4 -8.8 54.4 0.0C54.4 8.8 48.8 14.4 40.0 14.4C31.2 14.4 25.7 5.7 20.0 0.0C14.3 -5.7 5.7 -14.3 0.0 -20.0C-5.7 -25.7 -14.4 -31.2 -14.4 -40.0C-14.4 -48.8 -8.8 -54.4 0.0 -54.4C8.8 -54.4 14.4 -48.8 14.4 -40.0C14.4 -31.2 5.7 -25.7 0.0 -20.0C-5.7 -14.3 -14.3 -5.7 -20.0 0.0C-25.7 5.7 -31.2 14.4 -40.0 14.4C-48.8 14.4 -54.4 8.8 -54.4 0.0C-54.4 -8.8 -48.8 -14.4 -40.0 -14.4C-31.2 -14.4 -25.7 -5.7 -20.0 0.0C-14.3 5.7 -5.7 14.3 0.0 20.0C5.7 25.7 14.4 31.2 14.4 40.0Z"/></svg><h2>Today's artists</h2>
+    <p id="season">Margazhi is the Tamil month from mid-December to mid-January. It is the season of music, when Chennai fills with concerts from morning to night, and communities around the world hold their own.</p>
+    <p>Four musicians share the stage today. Open a name to read more.</p>
+    <ul class="pieces" id="artists"></ul>
+  </section>
+  <section>
+    <svg class="mini" viewBox="-62 -62 124 124" aria-hidden="true"><circle cx="-40" cy="0" r="4"/><circle cx="0" cy="-40" r="4"/><circle cx="0" cy="0" r="4"/><circle cx="0" cy="40" r="4"/><circle cx="40" cy="0" r="4"/><path d="M14.4 40.0C14.4 48.8 8.8 54.4 0.0 54.4C-8.8 54.4 -14.4 48.8 -14.4 40.0C-14.4 31.2 -5.7 25.7 0.0 20.0C5.7 14.3 14.3 5.7 20.0 0.0C25.7 -5.7 31.2 -14.4 40.0 -14.4C48.8 -14.4 54.4 -8.8 54.4 0.0C54.4 8.8 48.8 14.4 40.0 14.4C31.2 14.4 25.7 5.7 20.0 0.0C14.3 -5.7 5.7 -14.3 0.0 -20.0C-5.7 -25.7 -14.4 -31.2 -14.4 -40.0C-14.4 -48.8 -8.8 -54.4 0.0 -54.4C8.8 -54.4 14.4 -48.8 14.4 -40.0C14.4 -31.2 5.7 -25.7 0.0 -20.0C-5.7 -14.3 -14.3 -5.7 -20.0 0.0C-25.7 5.7 -31.2 14.4 -40.0 14.4C-48.8 14.4 -54.4 8.8 -54.4 0.0C-54.4 -8.8 -48.8 -14.4 -40.0 -14.4C-31.2 -14.4 -25.7 -5.7 -20.0 0.0C-14.3 5.7 -5.7 14.3 0.0 20.0C5.7 25.7 14.4 31.2 14.4 40.0Z"/></svg><h2>Today's pieces</h2>
+    <p class="intro">Open a piece to see what it is about, what to listen for, and the closest thing to its raga in Western music.</p>
+    <p>The notes are written with Sa as C so they are easy to find on a piano. In the concert, Sa sits wherever it suits the performer.</p>
+    <p class="hint">The play buttons make sound. Please use headphones, or wait until after the concert.</p>
+    <ol class="pieces" id="pieces"></ol>
+  </section>
+  <section>
+    <svg class="mini" viewBox="-62 -62 124 124" aria-hidden="true"><circle cx="-40" cy="0" r="4"/><circle cx="0" cy="-40" r="4"/><circle cx="0" cy="0" r="4"/><circle cx="0" cy="40" r="4"/><circle cx="40" cy="0" r="4"/><path d="M14.4 40.0C14.4 48.8 8.8 54.4 0.0 54.4C-8.8 54.4 -14.4 48.8 -14.4 40.0C-14.4 31.2 -5.7 25.7 0.0 20.0C5.7 14.3 14.3 5.7 20.0 0.0C25.7 -5.7 31.2 -14.4 40.0 -14.4C48.8 -14.4 54.4 -8.8 54.4 0.0C54.4 8.8 48.8 14.4 40.0 14.4C31.2 14.4 25.7 5.7 20.0 0.0C14.3 -5.7 5.7 -14.3 0.0 -20.0C-5.7 -25.7 -14.4 -31.2 -14.4 -40.0C-14.4 -48.8 -8.8 -54.4 0.0 -54.4C8.8 -54.4 14.4 -48.8 14.4 -40.0C14.4 -31.2 5.7 -25.7 0.0 -20.0C-5.7 -14.3 -14.3 -5.7 -20.0 0.0C-25.7 5.7 -31.2 14.4 -40.0 14.4C-48.8 14.4 -54.4 8.8 -54.4 0.0C-54.4 -8.8 -48.8 -14.4 -40.0 -14.4C-31.2 -14.4 -25.7 -5.7 -20.0 0.0C-14.3 5.7 -5.7 14.3 0.0 20.0C5.7 25.7 14.4 31.2 14.4 40.0Z"/></svg><h2>What a scale can't show</h2>
+    <p>These comparisons are a doorway, not a translation. The play buttons give plain piano-style notes. A musician bends, shakes and slides between them, and leans on some far more than others. Listen for what the keyboard leaves out. That is where the raga lives.</p>
+  </section>
+</div>
+
+<!-- ============ TAB 3 ============ -->
+<div role="tabpanel" id="improv" aria-labelledby="tab-improv" hidden>
+  <section>
+    <svg class="mini" viewBox="-62 -62 124 124" aria-hidden="true"><circle cx="-40" cy="0" r="4"/><circle cx="0" cy="-40" r="4"/><circle cx="0" cy="0" r="4"/><circle cx="0" cy="40" r="4"/><circle cx="40" cy="0" r="4"/><path d="M14.4 40.0C14.4 48.8 8.8 54.4 0.0 54.4C-8.8 54.4 -14.4 48.8 -14.4 40.0C-14.4 31.2 -5.7 25.7 0.0 20.0C5.7 14.3 14.3 5.7 20.0 0.0C25.7 -5.7 31.2 -14.4 40.0 -14.4C48.8 -14.4 54.4 -8.8 54.4 0.0C54.4 8.8 48.8 14.4 40.0 14.4C31.2 14.4 25.7 5.7 20.0 0.0C14.3 -5.7 5.7 -14.3 0.0 -20.0C-5.7 -25.7 -14.4 -31.2 -14.4 -40.0C-14.4 -48.8 -8.8 -54.4 0.0 -54.4C8.8 -54.4 14.4 -48.8 14.4 -40.0C14.4 -31.2 5.7 -25.7 0.0 -20.0C-5.7 -14.3 -14.3 -5.7 -20.0 0.0C-25.7 5.7 -31.2 14.4 -40.0 14.4C-48.8 14.4 -54.4 8.8 -54.4 0.0C-54.4 -8.8 -48.8 -14.4 -40.0 -14.4C-31.2 -14.4 -25.7 -5.7 -20.0 0.0C-14.3 5.7 -5.7 14.3 0.0 20.0C5.7 25.7 14.4 31.2 14.4 40.0Z"/></svg><h2>Made in the moment</h2>
+    <p class="intro">Improvisation in Carnatic music is called manodharma, roughly "what the mind creates". It follows the raga and the tala strictly, and no two performances are the same.</p>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Technique</th><th>What is sung</th><th>Is there a beat cycle?</th><th>Easy way to spot it</th></tr></thead>
+        <tbody>
+          <tr><th>Alapanai</th><td>Open syllables</td><td>No</td><td>The drums are silent</td></tr>
+          <tr><th>Tanam</th><td>"Anantam", "tanam"</td><td>No cycle, but a strong pulse</td><td>It sounds like a plucked veena</td></tr>
+          <tr><th>Neraval</th><td>One line of the song</td><td>Yes</td><td>Same words, new melody each time</td></tr>
+          <tr><th>Swaram</th><td>Note names</td><td>Yes</td><td>You hear sa, ri, ga, ma, pa, dha, ni</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <div class="tech">
+      <div><h3>Alapanai</h3><p class="say">Painting the raga</p></div>
+      <div><p>A slow unveiling of the raga with no lyrics and no tala, sung on syllables such as "ta da ri na". The artist often begins near the home note, lingers on important notes, climbs to a peak and returns. The violin follows like a shadow, then plays its own alapanai.</p>
+      <p><strong>Listen for</strong> the phrase that tells you which raga it is. Experienced rasikas often know it within seconds.</p>
+      <p><strong>Western comparison:</strong> an unmeasured prelude, or a jazz pianist's free introduction before the band comes in.</p></div>
+    </div>
+    <div class="tech">
+      <div><h3>Tanam</h3><p class="say">The raga finds a pulse</p></div>
+      <div><p>Tanam comes after the alapanai in an RTP. It is still free of any tala cycle, but now the phrases throb in groups, sung on the syllables of "anantam" and "tanam". It is closely tied to veena playing, where the plucking hand gives it drive.</p>
+      <p><strong>Listen for</strong> the change in energy. The same raga you just heard floating is now striding.</p>
+      <p><strong>Western comparison:</strong> a toccata, with its restless, rhythmic exploration of a key.</p></div>
+    </div>
+    <div class="tech">
+      <div><h3>Neraval</h3><p class="say">One line, many lives</p></div>
+      <div><p>The artist takes a single line of the song and sings it again and again with fresh melodies. The words stay at their original places in the tala while everything around them changes. It usually begins slowly and moves to double speed, with the main artist and violin trading turns.</p>
+      <p><strong>Listen for</strong> how the meaning of the line deepens each time. Neraval is often described as filling out the line with feeling.</p>
+      <p><strong>Western comparison:</strong> a gospel singer returning to one line, finding something new in it on every pass.</p></div>
+    </div>
+    <div class="tech">
+      <div><h3>Kalpana swaram</h3><p class="say">Thinking aloud in notes</p></div>
+      <div><p>Here the artist improvises with the names of the notes: sa, ri, ga, ma, pa, dha, ni. Every round must land exactly on the starting point of a chosen line of the song. Rounds begin short, then grow longer and faster. The climax is often a korvai, a pattern repeated three times that resolves precisely on that point.</p>
+      <p><strong>Listen for</strong> the landing. If the audience bursts into applause, the artist has just arrived from somewhere improbable.</p>
+      <p><strong>Western comparison:</strong> jazz players trading solos over a form, while also singing the name of every note.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <svg class="mini" viewBox="-62 -62 124 124" aria-hidden="true"><circle cx="-40" cy="0" r="4"/><circle cx="0" cy="-40" r="4"/><circle cx="0" cy="0" r="4"/><circle cx="0" cy="40" r="4"/><circle cx="40" cy="0" r="4"/><path d="M14.4 40.0C14.4 48.8 8.8 54.4 0.0 54.4C-8.8 54.4 -14.4 48.8 -14.4 40.0C-14.4 31.2 -5.7 25.7 0.0 20.0C5.7 14.3 14.3 5.7 20.0 0.0C25.7 -5.7 31.2 -14.4 40.0 -14.4C48.8 -14.4 54.4 -8.8 54.4 0.0C54.4 8.8 48.8 14.4 40.0 14.4C31.2 14.4 25.7 5.7 20.0 0.0C14.3 -5.7 5.7 -14.3 0.0 -20.0C-5.7 -25.7 -14.4 -31.2 -14.4 -40.0C-14.4 -48.8 -8.8 -54.4 0.0 -54.4C8.8 -54.4 14.4 -48.8 14.4 -40.0C14.4 -31.2 5.7 -25.7 0.0 -20.0C-5.7 -14.3 -14.3 -5.7 -20.0 0.0C-25.7 5.7 -31.2 14.4 -40.0 14.4C-48.8 14.4 -54.4 8.8 -54.4 0.0C-54.4 -8.8 -48.8 -14.4 -40.0 -14.4C-31.2 -14.4 -25.7 -5.7 -20.0 0.0C-14.3 5.7 -5.7 14.3 0.0 20.0C5.7 25.7 14.4 31.2 14.4 40.0Z"/></svg><h2>How they come together in an RTP</h2>
+    <p>Ragam Tanam Pallavi brings all four together. The ragam is an extended alapanai. The tanam follows. Then the pallavi, one composed line, is explored through neraval, sung at different speeds against a steady tala, and finished with swarams, sometimes passing through several ragas. In today's concert, listen for this in the Darbari Kanada RTP, built on the line "Govardhana giridhara upasmahe".</p>
+    <h3 style="margin-top:2rem">And the percussionists</h3>
+    <p>Their improvisation is the thani avartanam. They trade long patterns, then shorter and shorter ones, until they play together and bring the song back with a final korvai. Keep the tala with your hand through it. It is the best seat in the house.</p>
+  </section>
+</div>
+</main>
+
+<footer><div class="wrap"><p class="nandri" lang="ta">நன்றி</p><p id="foot"></p></div></footer>
+
+<script>
+/* =====================================================================
+   EDIT ME: anything left as "" is simply not shown on the page.
+   ===================================================================== */
+const CONCERT = {
+  event: "Geeta's Fremont Margazhi",
+  artist: "Geeta Shankar",
+  venue: "",            // e.g. "Community Hall, Fremont"
+  date: "December 18, 2026"
+};
+
+const ARTISTS = [
+ {name:"Geeta Shankar", role:"Vocal", bio:[
+  "Geeta Shankar is a Carnatic vocalist, vainika, music educator, and digital creator who blends traditional South Indian classical music with educational social media content and tech-enabled practice tools. She began learning Carnatic vocal music at age four and the veena at age five, learning both under Sangita Kalanidhi Vidwan Shri Neyveli R. Santhanagopalan.",
+  "Her musical accolades include winning both the Carnatic Music Idol Junior and Senior North America titles, placing as the 2016 Advanced Pallavi Winner, and serving as an IndianRaga Fellow in 2014. Today, she performs regularly across the United States and India in solo recitals, dance productions, wedding ceremonies, and private events while teaching at the Geetanjali Music School founded by her mother, Smt. Akila Shankar.",
+  "A graduate of UC Berkeley, she has a tech career in San Francisco and builds AI and software practice tools for Carnatic students."]},
+ {name:"Tejas Srinivasan", role:"Violin", bio:[
+  "Tejas Srinivasan is a disciple of Vidwan Delhi Shri. P. Sunder Rajan. He was initially introduced to Carnatic vocal music by Shri. C.M. Venkatachalam. Tejas later began his Carnatic violin tutelage at the age of 8 from Shri. Sunder Rajan and is currently undergoing advanced vocal and violin training under his guidance.",
+  "He has a bachelor's degree in Computer Science and Statistics from Duke. He was a software engineer at Microsoft and is now working on his startup in the sports analytics space."]},
+ {name:"Amit Ranganathan", role:"Mridangam", bio:[
+  "Sri Amit Ranganathan is a disciple of Sri Ravindra Bharathy Sridharan. Amit is an accomplished mridangist based in the Bay Area. Since his arangetram in 2013, Amit has accompanied both emerging and senior artists across the United States and during the Chennai December Music Season.",
+  "He is a sought-after accompanist for Bharatanatyam and vocal arangetrams, dance productions, and studio recordings throughout the U.S. He has also performed at the prestigious San Francisco Ethnic Dance Festival, which celebrates and fosters appreciation for the diverse ethnic communities in the Bay Area.",
+  "Amit's talent and dedication have earned him several accolades at the prestigious Cleveland Thyagaraja Festival, including a first-place award in the senior mridangam competition. In addition to his mridangam training, he has also studied Carnatic vocal music under Smt. Jayashree Varadarajan.",
+  "Beyond his musical pursuits, Amit holds a bachelor's degree in Computer Science and currently works as a Software Engineer in the Bay Area."]},
+ {name:"Aditya Srivatsan", role:"Tabla", bio:[
+  "Aditya Srivatsan has been studying Tabla under Guru Pandit Shantilal Shah since 2003. He has also had the opportunity to receive training under Ustad Zakir Hussain by attending his annual workshops since 2011. Aditya has performed extensively in the US for both Hindustani and Carnatic concerts, as he has received training in both styles.",
+  "He won first place in the 2012 Cleveland Thyagaraja Music Festival for both the Tabla Solo and Accompaniment competitions and was also selected as a 2014 Indian Raga Fellow. In addition, Aditya is also adept at playing Western Classical Violin.",
+  "Aditya has a bachelor's and master's degree from Stanford University in Biomechanical Engineering. He went on to complete medical school and is currently a Neurologist at Stanford Hospital. He is passionate about music and medicine."]}
+];
+
+/* Swara spelling: ' means upper octave, a leading , means lower octave. */
+const PIECES = [
+ {title:"Ninnu Kori", kind:"Varnam", raga:"Vasantha", tala:"Adi, 8 beats", by:"Tachur Singaracharyulu", lang:"Telugu",
+  about:"The opening varnam. The title words mean \"longing for you\". Vasantha means spring, and the raga is considered auspicious and suited to the evening.",
+  listen:"The bright leap from Sa straight up to Ma. It is this raga's calling card.",
+  up:"S M1 G3 M1 D2 N3 S'", down:"S' N3 D2 M1 G3 R1 S",
+  cousin:"Major scale", c:"S R2 G3 M1 P D2 N3 S'",
+  west:"Take a major scale, remove the fifth (G), and lower the second note from D to D♭. Without the fifth to lean on, the fourth (F) becomes the resting place, which gives Vasantha its floating quality."},
+ {title:"Vatapi Ganapatim", kind:"Kriti", raga:"Hamsadhwani", tala:"Adi, 8 beats", by:"Muthuswami Dikshitar", lang:"Sanskrit",
+  about:"One of the best-known pieces in Carnatic music: a salutation to Ganesha, the elephant-faced remover of obstacles.",
+  listen:"The opening line returns again and again, each time with a more elaborate variation. These are sangatis.",
+  up:"S R2 G3 P N3 S'", down:"S' N3 P G3 R2 S",
+  cousin:"Major pentatonic", c:"S R2 G3 P D2 S'",
+  west:"Five notes, all from the major scale. It is the familiar major pentatonic with the sixth (A) swapped for the seventh (B). Play all five together and you get a C major 9 chord, which is why it sounds so open and sunny to Western ears."},
+ {title:"Padavini", kind:"Kriti", raga:"Salagabhairavi", tala:"Adi, 8 beats", by:"Tyagaraja", lang:"Telugu",
+  about:"Padavi means rank or status. Tyagaraja says that true devotion is the only status worth having, not wealth, power or fame.",
+  listen:"The climb is lean and the descent is full. Notice how the colour darkens on the way down.",
+  up:"S R2 M1 P D2 S'", down:"S' N2 D2 P M1 G2 R2 S",
+  cousin:"Dorian mode", c:"S R2 G2 M1 P D2 N2 S'",
+  west:"The descent is the Dorian mode, the minor-like scale of \"Scarborough Fair\". The ascent skips the third and seventh, so going up you can't tell whether it is major or minor. The answer comes only on the way down."},
+ {title:"Manavinalakincharadate", kind:"Kriti", raga:"Nalinakanti", tala:"Adi, 8 beats", by:"Tyagaraja", lang:"Telugu",
+  about:"\"Won't you listen to my plea?\" Tyagaraja is speaking to his own mind, offering to share the secrets of devotion to Rama.",
+  listen:"A quick, playful zigzag: the melody jumps to Ga, dips back to Ri, then runs on.",
+  up:"S G3 R2 M1 P N3 S'", down:"S' N3 P M1 G3 R2 S",
+  cousin:"Major scale", c:"S R2 G3 M1 P D2 N3 S'",
+  west:"These are the notes of the major scale without the sixth (A). What makes it Nalinakanti is the order. Going up, you must step C, E, D, F. Play those same notes in a straight line and the raga disappears."},
+ {title:"Needu Mahima", kind:"Submain", raga:"Hamsanandi", tala:"Adi, 8 beats", by:"Muthiah Bhagavatar", lang:"Telugu",
+  about:"The title means \"your greatness\". The composer, Harikesanallur Muthiah Bhagavatar (1877 to 1945), was among the leading composers of his time.",
+  listen:"A yearning that never quite settles. Hamsanandi is loved as a raga of dusk.",
+  up:"S R1 G3 M2 D2 N3 S'", down:"S' N3 D2 M2 G3 R1 S",
+  cousin:"Lydian mode", c:"S R2 G3 M2 P D2 N3 S'",
+  west:"Start from the Lydian mode, the dreamy major scale with a raised fourth (F♯). Lower the second to D♭ and remove the fifth. Here is a surprise: leave out the C and the other notes form a plain A major pentatonic. All the tension comes from hearing that sweet scale against a C drone."},
+ {title:"Nenarunchinanu", kind:"Kriti", raga:"Malavi", tala:"Adi, 8 beats", by:"Tyagaraja", lang:"Telugu",
+  about:"\"I have placed my affection in you\", Tyagaraja tells Rama, as the source of everything. It is a brisk piece, and a breather between two weighty ones.",
+  listen:"Speed and sparkle. The notes double back on themselves in both directions.",
+  up:"S R2 G3 M1 P N2 M1 D2 N2 S'", down:"S' N2 D2 N2 P M1 G3 M1 R2 S",
+  cousin:"Mixolydian mode", c:"S R2 G3 M1 P D2 N2 S'",
+  west:"The notes match the Mixolydian mode, a major scale with a lowered seventh (B♭), common in folk and rock. Malavi gives it a winding path, with hops and U-turns in place of a straight climb."},
+ {title:"Gurumalar", kind:"Main", raga:"Vagadeeswari", tala:"Khanda Triputa, 9 beats", by:"Neyveli R. Santhanagopalan", lang:"Tamil",
+  about:"The centrepiece of the concert, composed by Geeta's guru, Sangita Kalanidhi Neyveli Santhanagopalan. It is a song of gratitude to the guru. The singer asks the mind to bow every day at the guru's flower-like feet, and describes what follows: a teacher who cares for us tenderly, shows the right path, eases sorrow and deepens love. The guru guards us from arrogance, plants goodness in the mind and opens our eyes to lasting truth. </p><p>The raga's name suits it well. Vagadeeswari is also a name of Saraswati, goddess of speech, learning and music.",
+  listen:"The nine-beat cycle, counted as 5 + 2 + 2. Try following it with your hand: clap and four finger counts, clap and wave, clap and wave.",
+  up:"S R3 G3 M1 P D2 N2 S'", down:"S' N2 D2 P M1 G3 R3 S",
+  cousin:"Mixolydian mode", c:"S R2 G3 M1 P D2 N2 S'",
+  west:"This is the Mixolydian mode with its second note raised to D♯, right up against the E. Western ears hear a minor third and a major third side by side, the same rub that gives the blues its bite. Play C, E, G, B♭ and D♯ together and you have the 7♯9, often called the \"Hendrix chord\"."},
+ {title:"Ragam Tanam Pallavi", kind:"RTP", raga:"Darbari Kanada", tala:"Chatusra Jhampa, 7 beats in tisra nadai", by:"Geeta Shankar", lang:"Sanskrit",
+  about:"The pallavi line, composed by Geeta, is <strong>\"Govardhana giridhara upasmahe\"</strong>: we worship the one who lifted the Govardhana hill. It recalls the story of young Krishna raising the hill like an umbrella to shelter his village from a storm.</p><p>The cycle has seven beats, counted as 4 + 1 + 2. Tisra nadai means that each beat is divided into three, so 21 quick pulses flow through every cycle. To a Western musician, it is like seven beats of steady triplets.</p><p>Darbari Kanada is a majestic raga that Carnatic music adopted from the Hindustani tradition of North India. Its name recalls the royal court, or darbar, and legend links it to Tansen, musician to the emperor Akbar.",
+  listen:"Three stages: the free ragam, the pulsing tanam, then this one line and its transformations. Once the pallavi begins, count along: clap and three fingers, one clap, then clap and wave. You can practise it with the counter on the Carnatic music tab.",
+  up:"S R2 G2 M1 P D1 N2 S'", down:"S' D1 N2 P M1 P G2 M1 R2 S",
+  cousin:"Natural minor scale", c:"S R2 G2 M1 P D1 N2 S'",
+  west:"The notes are those of the natural minor scale, also called Aeolian. The difference is in the weight. The third (E♭) and sixth (A♭) swing in slow, heavy oscillations that no piano key can play, and the descent bends back on itself."},
+ {title:"Bhaktajana Vatsale", kind:"Abhang", raga:"Brindavana Saranga", tala:"", by:"Sant Namdev", lang:"Marathi",
+  about:"An abhang, a devotional song of Maharashtra's Varkari pilgrims. Namdev calls out to Vitthala, who loves his devotees like his own children: come to us.",
+  listen:"The rolling groove and the call of \"Vitthale\". The mood turns from concert hall to community singing.",
+  up:"S R2 M1 P N3 S'", down:"S' N2 P M1 R2 G2 R2 S",
+  cousin:"Suspended pentatonic", c:"S R2 M1 P N2 S'",
+  west:"Mostly C, D, F and G with a seventh, close to the open, \"suspended\" pentatonic sound. The seventh changes direction with the melody: B going up, B♭ coming down. Melodic minor does something similar with its upper notes."},
+ {title:"Sharana Sharana Eknatha", kind:"Abhang", raga:"Pilu", tala:"", by:"Sant Tukaram", lang:"Marathi",
+  about:"One poet-saint honours another. Tukaram bows at the feet of Eknath, who lived before him, and asks him to look past his faults and accept him.",
+  listen:"Tenderness and surrender. \"Sharana\" means \"I take refuge\".",
+  up:"S G2 M1 P N3 S'", down:"S' N3 D1 P M1 G2 R2 S",
+  cousin:"Harmonic minor scale", c:"S R2 G2 M1 P D1 N3 S'",
+  west:"At its core, Pilu is close to the harmonic minor scale. It is also a free spirit. Performers slip in both the major and minor versions of several notes, much as a singer might colour a folk ballad."},
+ {title:"Kamalanayana Vasudeva", kind:"Thukkada", raga:"Chenchurutti", tala:"Rupaka", by:"Bhadrachala Ramadasu", lang:"Sanskrit",
+  about:"\"Lotus-eyed Vasudeva, protect me.\" Ramadasu, a 17th-century saint-poet, is remembered for his songs to Rama at the temple in Bhadrachalam.",
+  listen:"A simple, folk-like tune that dips below the home note and comes back to rest.",
+  up:",D2 S R2 G3 M1 P D2 N2", down:"N2 D2 P M1 G3 R2 S ,N2 ,D2 ,P ,D2 S",
+  cousin:"Mixolydian mode", c:"S R2 G3 M1 P D2 N2 S'",
+  west:"Mixolydian again, the same seven notes as Malavi. Compare the two: Malavi darts about, while Chenchurutti strolls around the home note and never reaches the upper C in its basic scale. Same notes, different raga."},
+ {title:"Ramachandraya Janaka", kind:"Mangalam", raga:"Kurinji", tala:"", by:"Bhadrachala Ramadasu", lang:"Sanskrit",
+  about:"The closing benediction. It wishes auspiciousness to Rama, who delights the heart of Sita, daughter of King Janaka, and who grants his devotees' wishes. Ramadasu also composed the piece just before it, Kamalanayana Vasudeva.",
+  listen:"The word \"mangalam\", which returns at the end of each verse like a blessing. Many rasikas know this one by heart and may sing along.",
+  up:"S ,N3 S R2 G3 M1 P D2", down:"D2 P M1 G3 R2 S ,N3 S",
+  cousin:"Major scale", c:"S R2 G3 M1 P D2 N3 S'",
+  west:"Every note belongs to the major scale, so it will feel like home to Western ears. The difference is the range. Kurinji stays within a small space, from the B just below the home note up to A, and doesn't climb to the upper C. That gives it the gentle, close feeling of a lullaby."}
+];
+/* ================== end of the easily edited part ================== */
+
+const $=s=>document.querySelector(s);
+const SEMI={S:0,R1:1,R2:2,R3:3,G2:3,G3:4,M1:5,M2:6,P:7,D1:8,D2:9,N2:10,N3:11};
+const WEST={S:"C",R1:"D♭",R2:"D",R3:"D♯",G2:"E♭",G3:"E",M1:"F",M2:"F♯",P:"G",D1:"A♭",D2:"A",N2:"B♭",N3:"B"};
+const SOL={S:"Sa",R:"Ri",G:"Ga",M:"Ma",P:"Pa",D:"Dha",N:"Ni"};
+const parse=str=>str.split(" ").map(t=>{const k=t.replace(/[,']/g,"");return{k,semi:SEMI[k]+(t.includes("'")?12:0)-(t.includes(",")?12:0)}});
+
+/* header and footer */
+(()=>{const c=CONCERT,b=[c.event||"Concert by "+c.artist];
+ $("#byline").textContent=[b[0],c.venue,c.date].filter(Boolean).join(", ");
+ $("#artists").innerHTML=ARTISTS.map(a=>`<li><details><summary><span class="arch" aria-hidden="true"><svg><use href="#i-${a.role}"/></svg></span><span class="t">${a.name}</span><span class="k">${a.role}</span></summary><div class="body">${a.bio.map(x=>`<p>${x}</p>`).join("")}</div></details></li>`).join("");
+ $("#foot").textContent="Made for the rasikas of "+(c.event||c.artist+"'s concert")+(c.date?", "+c.date:"")+". Thank you for listening.";
+})();
+
+/* tabs */
+const tabs=[...document.querySelectorAll("[role=tab]")];
+function show(id,scroll){
+ if(!tabs.some(t=>t.getAttribute("aria-controls")===id))id="music";
+ stopAll();
+ tabs.forEach(t=>{const on=t.getAttribute("aria-controls")===id;t.setAttribute("aria-selected",on);t.tabIndex=on?0:-1;document.getElementById(t.getAttribute("aria-controls")).hidden=!on});
+ if(scroll){const nav=$("nav"),top=$("header").offsetHeight;if(scrollY>top)scrollTo({top,behavior:"instant"})}
+}
+tabs.forEach((t,i)=>{
+ t.onclick=()=>{const id=t.getAttribute("aria-controls");show(id,true);try{history.replaceState(null,"","#"+id)}catch(e){/* address can't change inside some previews */}};
+ t.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){const n=tabs[(i+d+tabs.length)%tabs.length];n.focus();n.click()}};
+});
+addEventListener("hashchange",()=>show(location.hash.slice(1),true));
+
+/* pieces */
+function keyboard(used){
+ const white=[],black=[];for(let s=-5;s<=12;s++){const m=(s+12)%12;([1,3,6,8,10].includes(m)?black:white).push(s)}
+ const w=100/white.length, names={0:"C",2:"D",4:"E",5:"F",7:"G",9:"A",11:"B"};
+ const inn=s=>used.has(s)?" in":"";
+ return `<div class="keys" role="img" aria-label="Piano keyboard with the raga's notes highlighted">`+
+  white.map((s,i)=>`<div class="w${inn(s)}" data-s="${s}" style="left:calc(${i*w}% + 1px);width:calc(${w}% - 2px)">${names[(s+12)%12]}</div>`).join("")+
+  black.map(s=>{const i=white.indexOf(s-1);return `<div class="b${inn(s)}" data-s="${s}" style="left:${(i+1)*w-w*.32}%;width:${w*.64}%"></div>`}).join("")+`</div>`;
+}
+const noteRow=(arr,off)=>`<div class="notes">`+arr.map((n,i)=>`<span data-i="${i+off}">${SOL[n.k[0]]}<small>${WEST[n.k]}</small></span>`).join("")+`</div>`;
+$("#pieces").innerHTML=PIECES.map((p,i)=>{
+ const u=parse(p.up),d=parse(p.down),used=new Set([...u,...d].map(n=>n.semi));
+ const f=(l,v)=>v?`<div><dt>${l}</dt><dd>${v}</dd></div>`:"";
+ return `<li><details${i===0?" open":""}><summary><span class="n">${i+1}</span><span class="t">${p.title}<span class="r">${p.raga}${p.tala?", "+p.tala.split(",")[0]+" tala":""}</span></span><span class="k">${p.kind}</span></summary>
+ <div class="body"><dl class="facts">${f("Composer",p.by)}${f("Language",p.lang)}${f("Tala",p.tala)}</dl>
+ <p>${p.about}</p><p><strong>Listen for:</strong> ${p.listen}</p>
+ <div class="west"><h3>${p.raga} beside the ${p.cousin.toLowerCase().replace("dorian","Dorian").replace("lydian","Lydian").replace("mixoLydian","Mixolydian")}</h3>
+ <p>${p.west}</p>
+ <div class="scale"><span>Going up</span>${noteRow(u,0)}<span>Going down</span>${noteRow(d,u.length)}</div>
+ ${keyboard(used)}
+ <div class="row"><button class="btn main" data-play="${i}" data-what="raga">Play ${p.raga}</button><button class="btn" data-play="${i}" data-what="west">Play ${p.cousin.toLowerCase().replace(/^(dorian|lydian|mixolydian)/,m=>m[0].toUpperCase()+m.slice(1))}</button></div></div></div></details></li>`}).join("");
+
+/* sound */
+let ac,timers=[],nodes=[],playing=null;
+const hz=s=>261.63*Math.pow(2,s/12);
+function tone(s,t,len,vol){
+ [[1,1],[2,.45],[3,.22],[4,.1]].forEach(([m,a])=>{const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=hz(s)*m;
+  g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol*a,t+.012);g.gain.exponentialRampToValueAtTime(.0001,t+len/Math.sqrt(m));
+  o.connect(g).connect(ac.destination);o.start(t);o.stop(t+len+.05);nodes.push(o)});
+}
+/* Continuous tambura drone, the same recipe as the Svara app: low Sa, Pa, Sa, Sa. */
+const DRONE_VOLUME=1.4;  // raise or lower this to change the drone
+const LOW_SA=65.41, SHARP=[0,1.5,4,8,14];
+let drone=null;
+function startDrone(second){
+ const t=ac.currentTime,master=ac.createGain(),hpf=ac.createBiquadFilter(),src=[];
+ master.gain.setValueAtTime(0,t);master.gain.linearRampToValueAtTime(DRONE_VOLUME,t+1.2);
+ hpf.type="highpass";hpf.frequency.value=50;hpf.Q.value=.5;master.connect(hpf).connect(ac.destination);
+ const strings=[1,second,2,2],n=strings.length;
+ const sine=(f,v)=>{const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=f;g.gain.value=v;o.connect(g).connect(master);o.start();src.push(o)};
+ const buf=ac.createBuffer(1,ac.sampleRate*2,ac.sampleRate),d=buf.getChannelData(0);for(let k=0;k<d.length;k++)d[k]=Math.random()*2-1;
+ strings.forEach(x=>{const f=LOW_SA*x;
+  [.28,.38,.22,.10,.05].forEach((v,i)=>sine(f*(i+1)*Math.pow(2,SHARP[i]/1200),v*.18/n));
+  [-3.5,3.5].forEach(c=>sine(f*2*Math.pow(2,c/1200),.06/n));
+  const b=ac.createBufferSource(),bp=ac.createBiquadFilter(),g=ac.createGain();b.buffer=buf;b.loop=true;bp.type="bandpass";bp.frequency.value=f*1.8;bp.Q.value=12;g.gain.value=.022/n;
+  b.connect(bp).connect(g).connect(master);b.start();src.push(b)});
+ drone={master,src};
+}
+function stopDrone(){
+ if(!drone)return;const {master,src}=drone,t=ac.currentTime;drone=null;
+ const v=master.gain.value;master.gain.cancelScheduledValues(t);master.gain.setValueAtTime(v,t);master.gain.linearRampToValueAtTime(0,t+.8);
+ src.forEach(o=>o.stop(t+.9));
+}
+function audio(){ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume()}
+function stopAll(){
+ timers.forEach(clearTimeout);timers=[];stopDrone();nodes.forEach(o=>{try{o.stop()}catch(e){}});nodes=[];
+ document.querySelectorAll(".keys .on,.notes .on,.beats .on").forEach(e=>e.classList.remove("on"));
+ if(playing){playing.textContent=playing.dataset.label;playing=null}
+}
+function begin(btn){const same=playing===btn;stopAll();if(same)return false;audio();btn.dataset.label=btn.textContent;btn.textContent="Stop";playing=btn;return true}
+$("#pieces").addEventListener("click",e=>{
+ const b=e.target.closest("[data-play]");if(!b||!begin(b))return;
+ const p=PIECES[b.dataset.play],box=b.closest(".west"),raga=b.dataset.what==="raga";
+ const c=parse(p.c),seq=raga?[...parse(p.up),...parse(p.down)]:[...c,...c.slice().reverse()];
+ const step=.52,lead=1.5,t0=ac.currentTime+lead,total=lead+seq.length*step+1.2,has=k=>seq.some(n=>n.k===k);
+ startDrone(has("P")?3/2:has("M1")?4/3:2);   // ragas without Pa get Ma or Sa on that string
+ seq.forEach((n,i)=>{tone(n.semi,t0+i*step,1.1,.2);
+  timers.push(setTimeout(()=>{box.querySelectorAll(".on").forEach(x=>x.classList.remove("on"));
+   box.querySelector(`.keys [data-s="${n.semi}"]`)?.classList.add("on");if(raga)box.querySelector(`.notes [data-i="${i}"]`)?.classList.add("on")},(lead+i*step)*1000))});
+ timers.push(setTimeout(stopAll,total*1000));
+});
+/* closing a piece stops its sound */
+document.querySelectorAll("details").forEach(d=>d.addEventListener("toggle",()=>{if(!d.open&&playing&&d.contains(playing))stopAll()}));
+
+/* tala counter */
+const C="Clap",W="Wave",F=["Little","Ring","Middle","Index"];
+const TALAS={
+ "Adi":{text:"Eight beats, grouped 4 + 2 + 2. This is the most common tala, and most of today's kritis use it.",b:[C,F[0],F[1],F[2],C,W,C,W],starts:[0,4,6]},
+ "Rupaka":{text:"Shown here as the common concert count: two claps and a wave, three beats in all.",b:[C,C,W],starts:[0,1]},
+ "Khanda Triputa":{text:"Nine beats, grouped 5 + 2 + 2. Today's main piece, Gurumalar, is set to it.",b:[C,...F,C,W,C,W],starts:[0,5,7]},
+ "Chatusra Jhampa":{text:"Seven beats, grouped 4 + 1 + 2. Geeta's RTP uses it in tisra nadai, so each beat holds three pulses. Say \"ta ki ta\" on every beat and listen for the soft taps in between.",b:[C,F[0],F[1],F[2],C,C,W],starts:[0,4,5],nadai:3}
+};
+let tala="Adi";
+function drawTala(){
+ const t=TALAS[tala];
+ $("#talaPick").innerHTML=Object.keys(TALAS).map(k=>`<button class="btn" aria-pressed="${k===tala}">${k}</button>`).join("");
+ $("#talaText").textContent=t.text;
+ $("#beats").style.gridTemplateColumns=`repeat(${t.b.length},1fr)`;
+ $("#beats").innerHTML=t.b.map((x,i)=>`<li class="${t.starts.includes(i)?"start":""}"><b>${i+1}</b>${x}</li>`).join("");
+}
+$("#talaPick").onclick=e=>{const b=e.target.closest("button");if(!b)return;stopAll();tala=b.textContent;drawTala();[...$("#talaPick").children].find(x=>x.textContent===tala).focus()};
+$("#talaGo").onclick=e=>{
+ if(!begin(e.currentTarget))return;let i=0;const els=[...$("#beats").children],t=TALAS[tala];
+ (function tick(){els.forEach((x,j)=>x.classList.toggle("on",j===i));nodes=[];
+  if(t.b[i]===C)tone(i===0?0:-5,ac.currentTime,.35,.22);else tone(-12,ac.currentTime,.15,.1);
+  const beat=t.nadai?1050:800;for(let k=1;k<(t.nadai||1);k++)tone(12,ac.currentTime+k*beat/1000/t.nadai,.1,.05);
+  i=(i+1)%els.length;timers=[setTimeout(tick,beat)]})();
+};
+drawTala();
+show(location.hash.slice(1)||"music");
+</script>
+</body>
+</html>
